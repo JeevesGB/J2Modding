@@ -1,0 +1,16 @@
+// exception::exception at 00b35dc3
+
+/* Library Function - Single Match
+    public: __thiscall exception::exception(void)
+   
+   Library: Visual Studio 2003 Release */
+
+void __thiscall exception::exception(exception *this)
+
+{
+  *(undefined4 *)(this + 4) = 0;
+  *(undefined4 *)(this + 8) = 0;
+  *(undefined4 *)this = 0x10011aa0;
+  return;
+}
+
