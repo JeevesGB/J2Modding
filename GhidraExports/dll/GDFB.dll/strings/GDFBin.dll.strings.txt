@@ -1,0 +1,366 @@
+Address        Length   Type                   String
+----------------------------------------------------------------------------------------------------
+1000004d       44       ASCII (undefined)      !This program cannot be run in DOS mode.\r\r\n$
+1000020f       7        ASCII (undefined)      `.rdata
+10000237       6        ASCII (undefined)      @.data
+10000287       7        ASCII (undefined)      @.reloc
+100042ba       4        ASCII (undefined)      ueSj
+10004e86       4        ASCII (undefined)      FVSj
+100053d3       8        ASCII (undefined)      URPQQhTT
+100054e9       4        ASCII (undefined)      SVWj
+1000693b       5        ASCII (undefined)      SVWUj
+10008150       14       ASCII                  CorExitProcess
+10008160       11       ASCII                  mscoree.dll
+1000816c       7        ASCII                  .mixcrt
+10008174       13       ASCII                  EncodePointer
+10008184       12       ASCII                  KERNEL32.DLL
+10008194       13       ASCII                  DecodePointer
+100081a4       7        ASCII                  FlsFree
+100081ac       11       ASCII                  FlsSetValue
+100081b8       11       ASCII                  FlsGetValue
+100081c4       8        ASCII                  FlsAlloc
+100081d0       14       ASCII                  runtime error 
+100081e4       13       ASCII                  TLOSS error\r\n
+100081f4       12       ASCII                  SING error\r\n
+10008204       14       ASCII                  DOMAIN error\r\n
+10008218       154      ASCII                  R6034\r\nAn application has made an attempt to load the C runtime library incorrectly.\nPlease contact the application's support team for more information.\r\n
+100082b8       246      ASCII                  R6033\r\n- Attempt to use MSIL code from this assembly during native code initialization\nThis indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.\r\n
+100083b0       50       ASCII                  R6032\r\n- not enough space for locale information\r\n
+100083e8       98       ASCII                  R6031\r\n- Attempt to initialize the CRT more than once.\nThis indicates a bug in your application.\r\n
+1000844c       30       ASCII                  R6030\r\n- CRT not initialized\r\n
+1000846c       36       ASCII                  R6028\r\n- unable to initialize heap\r\n
+10008494       52       ASCII                  R6027\r\n- not enough space for lowio initialization\r\n
+100084cc       52       ASCII                  R6026\r\n- not enough space for stdio initialization\r\n
+10008504       37       ASCII                  R6025\r\n- pure virtual function call\r\n
+1000852c       52       ASCII                  R6024\r\n- not enough space for _onexit/atexit table\r\n
+10008564       40       ASCII                  R6019\r\n- unable to open console device\r\n
+10008590       32       ASCII                  R6018\r\n- unexpected heap error\r\n
+100085b4       44       ASCII                  R6017\r\n- unexpected multithread lock error\r\n
+100085e4       43       ASCII                  R6016\r\n- not enough space for thread data\r\n
+10008610       149      ASCII                  \r\nThis application has requested the Runtime to terminate it in an unusual way.\nPlease contact the application's support team for more information.\r\n
+100086a8       43       ASCII                  R6009\r\n- not enough space for environment\r\n
+100086d4       41       ASCII                  R6008\r\n- not enough space for arguments\r\n
+10008700       44       ASCII                  R6002\r\n- floating point support not loaded\r\n
+10008730       36       ASCII                  Microsoft Visual C++ Runtime Library
+10008760       22       ASCII                  <program name unknown>
+10008778       25       ASCII                  Runtime Error!\n\nProgram: 
+10008794       37       ASCII                  InitializeCriticalSectionAndSpinCount
+100087bc       12       ASCII                  kernel32.dll
+10008850       23       ASCII                  GetProcessWindowStation
+10008868       25       ASCII                  GetUserObjectInformationA
+10008884       18       ASCII                  GetLastActivePopup
+10008898       15       ASCII                  GetActiveWindow
+100088a8       11       ASCII                  MessageBoxA
+100088b4       10       ASCII                  USER32.DLL
+100090c8       8        ASCII                  HH:mm:ss
+100090d4       19       ASCII                  dddd, MMMM dd, yyyy
+100090e8       8        ASCII                  MM/dd/yy
+100090fc       8        ASCII                  December
+10009108       8        ASCII                  November
+10009114       7        ASCII                  October
+1000911c       9        ASCII                  September
+10009128       6        ASCII                  August
+10009130       4        ASCII (undefined)      July
+10009138       4        ASCII (undefined)      June
+10009140       5        ASCII                  April
+10009148       5        ASCII                  March
+10009150       8        ASCII                  February
+1000915c       7        ASCII                  January
+10009194       8        ASCII                  Saturday
+100091a0       6        ASCII                  Friday
+100091a8       8        ASCII                  Thursday
+100091b4       9        ASCII                  Wednesday
+100091c0       7        ASCII                  Tuesday
+100091c8       6        ASCII                  Monday
+100091d0       6        ASCII                  Sunday
+10009200       21       ASCII                  SunMonTueWedThuFriSat
+10009218       36       ASCII                  JanFebMarAprMayJunJulAugSepOctNovDec
+100092a0       28       ASCII (undefined)      d:\GDFBin\Release\GDFBin.pdb
+10009682       18       ASCII                  GetCurrentThreadId
+10009698       15       ASCII                  GetCommandLineA
+100096aa       8        ASCII                  HeapFree
+100096b6       13       ASCII                  GetVersionExA
+100096c6       9        ASCII                  HeapAlloc
+100096d2       14       ASCII                  GetProcessHeap
+100096e4       14       ASCII                  GetProcAddress
+100096f6       16       ASCII                  GetModuleHandleA
+1000970a       11       ASCII                  ExitProcess
+10009718       11       ASCII                  TlsGetValue
+10009726       8        ASCII                  TlsAlloc
+10009732       11       ASCII                  TlsSetValue
+10009740       7        ASCII                  TlsFree
+1000974a       20       ASCII                  InterlockedIncrement
+10009762       12       ASCII                  SetLastError
+10009772       12       ASCII                  GetLastError
+10009782       20       ASCII                  InterlockedDecrement
+1000979a       5        ASCII                  Sleep
+100097a2       14       ASCII                  SetHandleCount
+100097b4       12       ASCII                  GetStdHandle
+100097c4       11       ASCII                  GetFileType
+100097d2       15       ASCII                  GetStartupInfoA
+100097e4       21       ASCII                  DeleteCriticalSection
+100097fc       18       ASCII                  GetModuleFileNameA
+10009812       23       ASCII                  FreeEnvironmentStringsA
+1000982c       21       ASCII                  GetEnvironmentStrings
+10009844       23       ASCII                  FreeEnvironmentStringsW
+1000985e       19       ASCII                  WideCharToMultiByte
+10009874       22       ASCII                  GetEnvironmentStringsW
+1000988e       11       ASCII                  HeapDestroy
+1000989c       10       ASCII                  HeapCreate
+100098aa       11       ASCII                  VirtualFree
+100098b8       23       ASCII                  QueryPerformanceCounter
+100098d2       12       ASCII                  GetTickCount
+100098e2       19       ASCII                  GetCurrentProcessId
+100098f8       23       ASCII                  GetSystemTimeAsFileTime
+10009912       9        ASCII                  WriteFile
+1000991e       20       ASCII                  LeaveCriticalSection
+10009936       20       ASCII                  EnterCriticalSection
+1000994e       16       ASCII                  TerminateProcess
+10009962       17       ASCII                  GetCurrentProcess
+10009976       24       ASCII                  UnhandledExceptionFilter
+10009992       27       ASCII                  SetUnhandledExceptionFilter
+100099b0       17       ASCII                  IsDebuggerPresent
+100099c4       12       ASCII                  LoadLibraryA
+100099d4       25       ASCII                  InitializeCriticalSection
+100099f0       9        ASCII                  GetCPInfo
+100099fc       6        ASCII                  GetACP
+10009a06       8        ASCII                  GetOEMCP
+10009a12       15       ASCII                  IsValidCodePage
+10009a24       12       ASCII                  VirtualAlloc
+10009a34       11       ASCII                  HeapReAlloc
+10009a42       9        ASCII                  RtlUnwind
+10009a4e       8        ASCII                  HeapSize
+10009a5a       19       ASCII                  MultiByteToWideChar
+10009a70       14       ASCII                  GetLocaleInfoA
+10009a82       14       ASCII                  GetStringTypeA
+10009a94       14       ASCII                  GetStringTypeW
+10009aa6       12       ASCII                  LCMapStringA
+10009ab6       12       ASCII                  LCMapStringW
+10009ac4       12       ASCII                  KERNEL32.dll
+10009b08       20       ASCII                  GDFExampleBinary.dll
+1000a5c6       26       ASCII (undefined)                                
+1000a6a6       26       ASCII                  abcdefghijklmnopqrstuvwxyz
+1000a6c6       26       ASCII                  ABCDEFGHIJKLMNOPQRSTUVWXYZ
+1000a7ca       26       ASCII (undefined)                                
+1000a8b1       26       ASCII                  abcdefghijklmnopqrstuvwxyz
+1000a8d1       26       ASCII                  ABCDEFGHIJKLMNOPQRSTUVWXYZ
+1000d52b       5        ASCII (undefined)      \rIHDR
+1000d545       4        ASCII (undefined)      sRGB
+1000d552       4        ASCII (undefined)      gAMA
+1000d561       5        ASCII (undefined)       cHRM
+1000d58d       5        ASCII (undefined)      \tpHYs
+1000eb7e       4        ASCII (undefined)      TL*c
+1000f019       4        ASCII (undefined)      Ov4c
+10010e20       5        ASCII (undefined)      @<pL6
+1001444d       4        ASCII (undefined)      ![ \t
+100162cb       5        ASCII (undefined)      _Xx0l
+1001634b       4        ASCII (undefined)      8~B{
+100163cd       5        ASCII (undefined)      +:-Rp
+10016ef5       7        ASCII (undefined)      G0_U(^U
+1001721f       5        ASCII (undefined)      F]&G"
+100178e3       5        ASCII (undefined)      |MX;1
+10021535       4        ASCII (undefined)      GM_<
+10021e2f       4        ASCII (undefined)      D_lu
+10022993       4        ASCII (undefined)      "lM<
+10022b63       4        ASCII (undefined)      T-MK
+100249e2       4        ASCII (undefined)      U,;D
+100270fc       4        ASCII (undefined)      ru~p
+100297f6       5        ASCII (undefined)      uX|4=
+1002c813       5        ASCII (undefined)      \rIHDR
+1002c82d       4        ASCII (undefined)      sRGB
+1002c83a       4        ASCII (undefined)      gAMA
+1002c849       5        ASCII (undefined)       cHRM
+1002c875       5        ASCII (undefined)      \tpHYs
+1002de66       4        ASCII (undefined)      TL*c
+1002e301       4        ASCII (undefined)      Ov4c
+10030108       5        ASCII (undefined)      @<pL6
+10033735       4        ASCII (undefined)      ![ \t
+100355b3       5        ASCII (undefined)      _Xx0l
+10035633       4        ASCII (undefined)      8~B{
+100356b5       5        ASCII (undefined)      +:-Rp
+100361dd       7        ASCII (undefined)      G0_U(^U
+10036507       5        ASCII (undefined)      F]&G"
+10036bcb       5        ASCII (undefined)      |MX;1
+1004081d       4        ASCII (undefined)      GM_<
+10041117       4        ASCII (undefined)      D_lu
+10041c7b       4        ASCII (undefined)      "lM<
+10041e4b       4        ASCII (undefined)      T-MK
+10043cca       4        ASCII (undefined)      U,;D
+100463e4       4        ASCII (undefined)      ru~p
+10048ade       5        ASCII (undefined)      uX|4=
+1004bafb       5        ASCII (undefined)      \rIHDR
+1004bb15       4        ASCII (undefined)      sRGB
+1004bb22       4        ASCII (undefined)      gAMA
+1004bb31       5        ASCII (undefined)       cHRM
+1004bb5d       5        ASCII (undefined)      \tpHYs
+1004d14e       4        ASCII (undefined)      TL*c
+1004d5e9       4        ASCII (undefined)      Ov4c
+1004f3f0       5        ASCII (undefined)      @<pL6
+10052a1d       4        ASCII (undefined)      ![ \t
+1005489b       5        ASCII (undefined)      _Xx0l
+1005491b       4        ASCII (undefined)      8~B{
+1005499d       5        ASCII (undefined)      +:-Rp
+100554c5       7        ASCII (undefined)      G0_U(^U
+100557ef       5        ASCII (undefined)      F]&G"
+10055eb3       5        ASCII (undefined)      |MX;1
+1005fb05       4        ASCII (undefined)      GM_<
+100603ff       4        ASCII (undefined)      D_lu
+10060f63       4        ASCII (undefined)      "lM<
+10061133       4        ASCII (undefined)      T-MK
+10062fb2       4        ASCII (undefined)      U,;D
+100656cc       4        ASCII (undefined)      ru~p
+10067dc6       5        ASCII (undefined)      uX|4=
+1006ade3       5        ASCII (undefined)      \rIHDR
+1006adfd       4        ASCII (undefined)      sRGB
+1006ae0a       4        ASCII (undefined)      gAMA
+1006ae19       5        ASCII (undefined)       cHRM
+1006ae45       5        ASCII (undefined)      \tpHYs
+1006c436       4        ASCII (undefined)      TL*c
+1006c8d1       4        ASCII (undefined)      Ov4c
+1006e6d8       5        ASCII (undefined)      @<pL6
+10071d05       4        ASCII (undefined)      ![ \t
+10073b83       5        ASCII (undefined)      _Xx0l
+10073c03       4        ASCII (undefined)      8~B{
+10073c85       5        ASCII (undefined)      +:-Rp
+100747ad       7        ASCII (undefined)      G0_U(^U
+10074ad7       5        ASCII (undefined)      F]&G"
+1007519b       5        ASCII (undefined)      |MX;1
+1007eded       4        ASCII (undefined)      GM_<
+1007f6e7       4        ASCII (undefined)      D_lu
+1008024b       4        ASCII (undefined)      "lM<
+1008041b       4        ASCII (undefined)      T-MK
+1008229a       4        ASCII (undefined)      U,;D
+100849b4       4        ASCII (undefined)      ru~p
+100870ae       5        ASCII (undefined)      uX|4=
+1008a0cb       5        ASCII (undefined)      \rIHDR
+1008a0e5       4        ASCII (undefined)      sRGB
+1008a0f2       4        ASCII (undefined)      gAMA
+1008a101       5        ASCII (undefined)       cHRM
+1008a12d       5        ASCII (undefined)      \tpHYs
+1008b71e       4        ASCII (undefined)      TL*c
+1008bbb9       4        ASCII (undefined)      Ov4c
+1008d9c0       5        ASCII (undefined)      @<pL6
+10090fed       4        ASCII (undefined)      ![ \t
+10092e6b       5        ASCII (undefined)      _Xx0l
+10092eeb       4        ASCII (undefined)      8~B{
+10092f6d       5        ASCII (undefined)      +:-Rp
+10093a95       7        ASCII (undefined)      G0_U(^U
+10093dbf       5        ASCII (undefined)      F]&G"
+10094483       5        ASCII (undefined)      |MX;1
+1009e0d5       4        ASCII (undefined)      GM_<
+1009e9cf       4        ASCII (undefined)      D_lu
+1009f533       4        ASCII (undefined)      "lM<
+1009f703       4        ASCII (undefined)      T-MK
+100a1582       4        ASCII (undefined)      U,;D
+100a3c9c       4        ASCII (undefined)      ru~p
+100a6396       5        ASCII (undefined)      uX|4=
+100a93b3       5        ASCII (undefined)      \rIHDR
+100a93cd       4        ASCII (undefined)      sRGB
+100a93da       4        ASCII (undefined)      gAMA
+100a93e9       5        ASCII (undefined)       cHRM
+100a9415       5        ASCII (undefined)      \tpHYs
+100aaa06       4        ASCII (undefined)      TL*c
+100aaea1       4        ASCII (undefined)      Ov4c
+100acca8       5        ASCII (undefined)      @<pL6
+100b02d5       4        ASCII (undefined)      ![ \t
+100b2153       5        ASCII (undefined)      _Xx0l
+100b21d3       4        ASCII (undefined)      8~B{
+100b2255       5        ASCII (undefined)      +:-Rp
+100b2d7d       7        ASCII (undefined)      G0_U(^U
+100b30a7       5        ASCII (undefined)      F]&G"
+100b376b       5        ASCII (undefined)      |MX;1
+100bd3bd       4        ASCII (undefined)      GM_<
+100bdcb7       4        ASCII (undefined)      D_lu
+100be81b       4        ASCII (undefined)      "lM<
+100be9eb       4        ASCII (undefined)      T-MK
+100c086a       4        ASCII (undefined)      U,;D
+100c2f84       4        ASCII (undefined)      ru~p
+100c567e       5        ASCII (undefined)      uX|4=
+100c869b       5        ASCII (undefined)      \rIHDR
+100c86b5       4        ASCII (undefined)      sRGB
+100c86c2       4        ASCII (undefined)      gAMA
+100c86d1       5        ASCII (undefined)       cHRM
+100c86fd       5        ASCII (undefined)      \tpHYs
+100c9cee       4        ASCII (undefined)      TL*c
+100ca189       4        ASCII (undefined)      Ov4c
+100cbf90       5        ASCII (undefined)      @<pL6
+100cf5bd       4        ASCII (undefined)      ![ \t
+100d143b       5        ASCII (undefined)      _Xx0l
+100d14bb       4        ASCII (undefined)      8~B{
+100d153d       5        ASCII (undefined)      +:-Rp
+100d2065       7        ASCII (undefined)      G0_U(^U
+100d238f       5        ASCII (undefined)      F]&G"
+100d2a53       5        ASCII (undefined)      |MX;1
+100dc6a5       4        ASCII (undefined)      GM_<
+100dcf9f       4        ASCII (undefined)      D_lu
+100ddb03       4        ASCII (undefined)      "lM<
+100ddcd3       4        ASCII (undefined)      T-MK
+100dfb52       4        ASCII (undefined)      U,;D
+100e226c       4        ASCII (undefined)      ru~p
+100e4966       5        ASCII (undefined)      uX|4=
+100e7983       5        ASCII (undefined)      \rIHDR
+100e799d       4        ASCII (undefined)      sRGB
+100e79aa       4        ASCII (undefined)      gAMA
+100e79b9       5        ASCII (undefined)       cHRM
+100e79e5       5        ASCII (undefined)      \tpHYs
+100e8fd6       4        ASCII (undefined)      TL*c
+100e9471       4        ASCII (undefined)      Ov4c
+100eb278       5        ASCII (undefined)      @<pL6
+100ee8a5       4        ASCII (undefined)      ![ \t
+100f0723       5        ASCII (undefined)      _Xx0l
+100f07a3       4        ASCII (undefined)      8~B{
+100f0825       5        ASCII (undefined)      +:-Rp
+100f134d       7        ASCII (undefined)      G0_U(^U
+100f1677       5        ASCII (undefined)      F]&G"
+100f1d3b       5        ASCII (undefined)      |MX;1
+100fb98d       4        ASCII (undefined)      GM_<
+100fc287       4        ASCII (undefined)      D_lu
+100fcdeb       4        ASCII (undefined)      "lM<
+100fcfbb       4        ASCII (undefined)      T-MK
+100fee3a       4        ASCII (undefined)      U,;D
+10101554       4        ASCII (undefined)      ru~p
+10103c4e       5        ASCII (undefined)      uX|4=
+10106c6b       5        ASCII (undefined)      \rIHDR
+10106c85       4        ASCII (undefined)      sRGB
+10106c92       4        ASCII (undefined)      gAMA
+10106ca1       5        ASCII (undefined)       cHRM
+10106ccd       5        ASCII (undefined)      \tpHYs
+101082be       4        ASCII (undefined)      TL*c
+10108759       4        ASCII (undefined)      Ov4c
+1010a560       5        ASCII (undefined)      @<pL6
+1010db8d       4        ASCII (undefined)      ![ \t
+1010fa0b       5        ASCII (undefined)      _Xx0l
+1010fa8b       4        ASCII (undefined)      8~B{
+1010fb0d       5        ASCII (undefined)      +:-Rp
+10110635       7        ASCII (undefined)      G0_U(^U
+1011095f       5        ASCII (undefined)      F]&G"
+10111023       5        ASCII (undefined)      |MX;1
+1011ac75       4        ASCII (undefined)      GM_<
+1011b56f       4        ASCII (undefined)      D_lu
+1011c0d3       4        ASCII (undefined)      "lM<
+1011c2a3       4        ASCII (undefined)      T-MK
+1011e122       4        ASCII (undefined)      U,;D
+1012083c       4        ASCII (undefined)      ru~p
+10122f36       5        ASCII (undefined)      uX|4=
+10124fea       14       Unicode                StringFileInfo
+1012500e       8        Unicode                080904b0
+10125026       11       Unicode                CompanyName
+10125040       11       Unicode                Juice Games
+1012505e       15       Unicode                FileDescription
+10125080       10       Unicode                GDF Binary
+1012509e       11       Unicode                FileVersion
+101250b8       10       Unicode                1, 0, 0, 1
+101250d6       12       Unicode                InternalName
+101250f0       11       Unicode                Juiced2_HIN
+1012510e       14       Unicode                LegalCopyright
+1012512c       30       Unicode                Copyright (C) Juice Games 2007
+10125172       16       Unicode                OriginalFilename
+10125194       9        Unicode                GDFBin.rc
+101251ae       11       Unicode                ProductName
+101251c8       6        Unicode                GDFBin
+101251de       14       Unicode                ProductVersion
+101251fc       10       Unicode                1, 0, 0, 1
+1012521a       11       Unicode                VarFileInfo
+1012523a       11       Unicode                Translation
+10126629       9        ASCII (undefined)      5 5@5\5`5
+1012670f       5        ASCII (undefined)      ;@<D<

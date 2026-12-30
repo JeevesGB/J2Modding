@@ -1,0 +1,14 @@
+// ___crtInitCritSecNoSpinCount@8 at 100033dd
+
+/* Library Function - Single Match
+    ___crtInitCritSecNoSpinCount@8
+   
+   Library: Visual Studio 2005 Release */
+
+undefined4 ___crtInitCritSecNoSpinCount_8(LPCRITICAL_SECTION param_1)
+
+{
+  InitializeCriticalSection(param_1);
+  return 1;
+}
+
