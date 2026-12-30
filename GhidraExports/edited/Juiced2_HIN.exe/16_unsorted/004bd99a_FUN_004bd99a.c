@@ -1,0 +1,25 @@
+// FUN_004bd99a at 004bd99a
+
+undefined4 FUN_004bd99a(int param_1)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  char *_Str2;
+  int iVar3;
+  
+  puVar1 = FUN_004bd9fa();
+  iVar3 = 0;
+  _Str2 = (char *)(puVar1 + 5);
+  do {
+    iVar2 = __stricmp((char *)(param_1 + 0x30),_Str2);
+    if (iVar2 == 0) {
+      return puVar1[iVar3 * 0x15 + 0x19];
+    }
+    iVar3 = iVar3 + 1;
+    _Str2 = _Str2 + 0x54;
+  } while (iVar3 < 0x12);
+  DebugBreak();
+  return 0;
+}
+

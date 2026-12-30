@@ -1,0 +1,39 @@
+// FUN_005eeb30 at 005eeb30
+
+void FUN_005eeb30(void)
+
+{
+  undefined4 *puVar1;
+  int local_18;
+  int local_14;
+  int local_8;
+  int local_4;
+  
+  local_18 = 0;
+  FUN_0056e550();
+  FUN_0056e7d0();
+  if (local_14 == 0) {
+    FUN_0056e9a0(0x20);
+    puVar1 = (undefined4 *)(local_8 + 8 + local_4);
+    *(undefined4 *)(local_8 + 0x100030) = 1;
+  }
+  else {
+    puVar1 = (undefined4 *)(local_8 + 0x80020 + local_4);
+  }
+  local_4 = local_4 + 0x20;
+  if (puVar1 != (undefined4 *)0x0) {
+    FUN_00694c90(&local_18);
+    FUN_0056ef40();
+    *puVar1 = jet::public_interface::IViewport::ThreadCmd_setVPRenderer::vftable;
+    puVar1[4] = 0;
+    puVar1[5] = 0;
+    FUN_005ef080(puVar1 + 4);
+    FUN_005eefd0();
+    if (local_18 != 0) {
+      FUN_0056f130();
+    }
+  }
+  FUN_0056e870();
+  return;
+}
+
