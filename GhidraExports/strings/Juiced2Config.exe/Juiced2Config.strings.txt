@@ -1,0 +1,675 @@
+Address        Length   Type                   String
+----------------------------------------------------------------------------------------------------
+0040004d       44       ASCII (undefined)      !This program cannot be run in DOS mode.\r\r\n$
+004000f0       4        ASCII (undefined)      '(3G
+00400207       7        ASCII (undefined)      `.rdata
+0040022f       6        ASCII (undefined)      @.data
+00401060       6        ASCII (undefined)      L$<QSj
+00401082       6        ASCII (undefined)      D$8PSj
+00401312       4        ASCII (undefined)      D$p#
+00401322       4        ASCII (undefined)      D$x!
+00401339       4        ASCII (undefined)      D$XK
+00401341       4        ASCII (undefined)      D$`O
+0040137e       4        ASCII (undefined)      D$HI
+00401386       4        ASCII (undefined)      D$LK
+00401765       5        ASCII (undefined)      t$,Vj
+0040187d       4        ASCII (undefined)      h(aA
+0040188e       4        ASCII (undefined)      %(aA
+00401bce       4        ASCII (undefined)      h(aA
+00401bdb       4        ASCII (undefined)      %(aA
+00401c28       4        ASCII (undefined)      h(aA
+00401c35       4        ASCII (undefined)      %(aA
+00401c72       4        ASCII (undefined)      h(aA
+00401c7f       4        ASCII (undefined)      %(aA
+00401cbc       4        ASCII (undefined)      h(aA
+00401cc9       4        ASCII (undefined)      %(aA
+00401d06       4        ASCII (undefined)      h(aA
+00401d13       4        ASCII (undefined)      %(aA
+00401d50       4        ASCII (undefined)      h(aA
+00401d5d       4        ASCII (undefined)      %(aA
+00401d9a       4        ASCII (undefined)      h(aA
+00401da7       4        ASCII (undefined)      %(aA
+00401de4       4        ASCII (undefined)      h(aA
+00401df1       4        ASCII (undefined)      %(aA
+00401e2e       4        ASCII (undefined)      h(aA
+00401e3b       4        ASCII (undefined)      %(aA
+00401e78       4        ASCII (undefined)      h(aA
+00401e85       4        ASCII (undefined)      %(aA
+00401ec2       4        ASCII (undefined)      h(aA
+00401ecf       4        ASCII (undefined)      %(aA
+00401f0c       4        ASCII (undefined)      h(aA
+00401f19       4        ASCII (undefined)      %(aA
+00401f56       4        ASCII (undefined)      h(aA
+00401f63       4        ASCII (undefined)      %(aA
+00401fa0       4        ASCII (undefined)      h(aA
+00401fad       4        ASCII (undefined)      %(aA
+00401fea       4        ASCII (undefined)      h(aA
+00401ff7       4        ASCII (undefined)      %(aA
+00402034       4        ASCII (undefined)      h(aA
+00402041       4        ASCII (undefined)      %(aA
+0040239a       4        ASCII (undefined)      D$,o
+00402944       5        ASCII (undefined)      9- aA
+00402984       4        ASCII (undefined)      h(aA
+00402995       4        ASCII (undefined)      %(aA
+004029a1       4        ASCII (undefined)      D$,h
+004029b5       4        ASCII (undefined)      L$8h
+004029cc       4        ASCII (undefined)      D$Dh
+004029de       5        ASCII (undefined)      L$$Qj
+00402a54       4        ASCII (undefined)      h(aA
+00402a65       4        ASCII (undefined)      %(aA
+00402a71       4        ASCII (undefined)      T$,h
+00402a83       5        ASCII (undefined)      D$$Pj
+00402cac       5        ASCII (undefined)      T$\Rj
+00402e9a       4        ASCII (undefined)      D$8 
+00402ef4       5        ASCII (undefined)      L$0Qj
+00402f16       5        ASCII (undefined)      L$<Qj
+00402f30       5        ASCII (undefined)      L$8Qj
+00402fbe       5        ASCII (undefined)      D$4Pj
+00402fe0       5        ASCII (undefined)      D$DPj
+0040301a       5        ASCII (undefined)      D$,Pj
+00403062       5        ASCII (undefined)      \$\Sj
+0040313b       4        ASCII (undefined)      h(aA
+0040314c       4        ASCII (undefined)      %(aA
+00403332       4        ASCII (undefined)      \r aA
+004033b3       4        ASCII (undefined)      =(eA
+00403424       4        ASCII (undefined)      h(aA
+00403431       4        ASCII (undefined)      %(aA
+0040343f       5        ASCII (undefined)      D$@Pj
+00403479       4        ASCII (undefined)      h(aA
+00403486       4        ASCII (undefined)      %(aA
+00403490       5        ASCII (undefined)      T$@Rj
+00404652       4        ASCII (undefined)      h8\tA
+004046b8       4        ASCII (undefined)      h\3A
+00404a62       4        ASCII (undefined)      hh\tA
+00404ae6       4        ASCII (undefined)      t$pj
+00405ac4       4        ASCII (undefined)      T$ j
+00405ae1       4        ASCII (undefined)      T$Pj
+00405c20       4        ASCII (undefined)      h aA
+00405dd6       4        ASCII (undefined)      h R@
+004062e6       4        ASCII (undefined)      50eA
+004064fe       4        ASCII (undefined)      h0QA
+00406547       4        ASCII (undefined)      \r@eA
+00406554       4        ASCII (undefined)      h2\nA
+004065f3       4        ASCII (undefined)      54QA
+004066ec       5        ASCII (undefined)      95HeA
+004066f5       4        ASCII (undefined)      \rTeA
+00406ed9       4        ASCII (undefined)      5HeA
+00406ee4       4        ASCII (undefined)      \rTeA
+00406ef0       4        ASCII (undefined)      =LeA
+00406f96       6        ASCII (undefined)      j\nYQPj
+0040706b       4        ASCII (undefined)      -|fA
+004079dd       5        ASCII (undefined)      95|nA
+00407a37       4        ASCII (undefined)      5|nA
+00407b7e       4        ASCII (undefined)      5|nA
+00407bab       4        ASCII (undefined)      h85A
+00407e7b       4        ASCII (undefined)      hX5A
+00407fc9       4        ASCII (undefined)      hx5A
+004083f9       4        ASCII (undefined)      \r`^A
+00408419       4        ASCII (undefined)      \r`^A
+004091c1       4        ASCII (undefined)      =@QA
+00409338       4        ASCII (undefined)      =@QA
+004098f4       4        ASCII (undefined)      h 6A
+004098ff       4        ASCII (undefined)      5@mA
+004099cc       4        ASCII (undefined)      \rXUA
+004099d2       4        ASCII (undefined)      =\UA
+004099eb       4        ASCII (undefined)      =XUA
+00409ab7       4        ASCII (undefined)      \rdUA
+00409ae7       4        ASCII (undefined)      5LmA
+00409af3       6        ASCII (undefined)      j h@6A
+00409c12       4        ASCII (undefined)      \rXUA
+00409c1b       4        ASCII (undefined)      \r\UA
+00409cd3       4        ASCII (undefined)      h`6A
+00409ce3       4        ASCII (undefined)      5hmA
+0040a0c4       6        ASCII (undefined)      j,h 7A
+0040a262       4        ASCII (undefined)      hH7A
+0040a3e1       4        ASCII (undefined)      hh7A
+0040a6f6       4        ASCII (undefined)      hlUA
+0040ab60       4        ASCII (undefined)      =heA
+0040abda       4        ASCII (undefined)      5heA
+0040adbf       4        ASCII (undefined)      5xeA
+0040ae2f       4        ASCII (undefined)      5`eA
+0040b252       4        ASCII (undefined)      5|nA
+0040b25e       4        ASCII (undefined)      %|nA
+0040b52d       4        ASCII (undefined)      5|nA
+0040b832       4        ASCII (undefined)      ueSj
+0040b847       4        ASCII (undefined)      5|nA
+0040b8ce       4        ASCII (undefined)      5|nA
+0040b904       4        ASCII (undefined)      5|nA
+0040b935       4        ASCII (undefined)      5|nA
+0040c035       7        ASCII (undefined)      Wto=X_A
+0040c53a       4        ASCII (undefined)      h 8A
+0040c831       4        ASCII (undefined)      h@8A
+0040cb3f       4        ASCII (undefined)      h`8A
+0040d4e8       4        ASCII (undefined)      =@^A
+0040daa6       4        ASCII (undefined)      5|nA
+0040e84b       4        ASCII (undefined)      hx$A
+0040e869       7        ASCII (undefined)      ty9\r oA
+0040e87a       4        ASCII (undefined)      5 oA
+0040eb6d       4        ASCII (undefined)      SVWj
+0040ed23       5        ASCII (undefined)      SVWUj
+0040f0c4       5        ASCII (undefined)      ;5`_A
+0040f14b       7        ASCII (undefined)      v$;5|_A
+0040f1de       4        ASCII (undefined)      5(oA
+0040f41b       4        ASCII (undefined)      =,oA
+0040f87e       4        ASCII (undefined)      5|nA
+0040f9bb       4        ASCII (undefined)      5|nA
+0040fa12       4        ASCII (undefined)      5|nA
+0040fa8d       4        ASCII (undefined)      FVSj
+0040fa93       4        ASCII (undefined)      5|nA
+0040fb37       4        ASCII (undefined)      =@QA
+0040fcce       4        ASCII (undefined)      =d`A
+0040fd38       4        ASCII (undefined)      \rd`A
+0040fd76       4        ASCII (undefined)      h 9A
+0040feb9       4        ASCII (undefined)      h@9A
+004103f2       5        ASCII (undefined)      @h`.A
+004104a5       4        ASCII (undefined)      hh9A
+004107fa       4        ASCII (undefined)      hh.A
+00410839       4        ASCII (undefined)      hx.A
+00410856       4        ASCII (undefined)      h\3A
+004111f4       4        ASCII (undefined)      '(3G
+0041120c       14       ASCII                  bad allocation
+00411228       7        Unicode                Adapter
+00411238       24       Unicode                Software\THQ\Juiced2_HIN
+0041126c       14       Unicode                Juiced2 Config
+0041128c       7        Unicode                AppMenu
+004112a4       7        Unicode                AppIcon
+004112b4       8        Unicode                game.ico
+004112c8       22       Unicode                szDirectXVersionLetter
+004112f8       21       Unicode                dwDirectXVersionMinor
+00411324       21       Unicode                dwDirectXVersionMajor
+00411350       17       Unicode                DxDiag_SystemInfo
+00411394       4        Unicode                16xQ
+004113a0       4        Unicode                csaa
+004113b4       10       Unicode                widescreen
+004113cc       10       Unicode                audioflags
+004113e4       6        Unicode                Juiced
+004113f4       7        Unicode                Monitor
+00411404       8        Unicode                Windowed
+00411418       7        Unicode                Shaders
+00411428       12       Unicode                Antialiasing
+00411444       8        Unicode                RezDepth
+00411458       9        Unicode                RezHeight
+0041146c       8        Unicode                RezWidth
+004114ac       18       ASCII                  vector<T> too long
+004114c0       27       ASCII                  invalid map/set<T> iterator
+004114dc       19       ASCII                  map/set<T> too long
+004114f0       12       ASCII                  %dx%d %d-bit
+0041152c       17       ASCII                  Unknown exception
+00411568       14       ASCII                  CorExitProcess
+00411578       11       ASCII                  mscoree.dll
+0041158c       7        ASCII                  .mixcrt
+00411594       13       ASCII                  EncodePointer
+004115a4       12       ASCII                  KERNEL32.DLL
+004115b4       13       ASCII                  DecodePointer
+004115c4       7        ASCII                  FlsFree
+004115cc       11       ASCII                  FlsSetValue
+004115d8       11       ASCII                  FlsGetValue
+004115e4       8        ASCII                  FlsAlloc
+00411600       6        ASCII (undefined)      (null)
+00411641       6        ASCII (undefined)      `h````
+004116c4       14       ASCII                  runtime error 
+004116d8       13       ASCII                  TLOSS error\r\n
+004116e8       12       ASCII                  SING error\r\n
+004116f8       14       ASCII                  DOMAIN error\r\n
+00411708       154      ASCII                  R6034\r\nAn application has made an attempt to load the C runtime library incorrectly.\nPlease contact the application's support team for more information.\r\n
+004117a8       246      ASCII                  R6033\r\n- Attempt to use MSIL code from this assembly during native code initialization\nThis indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.\r\n
+004118a0       50       ASCII                  R6032\r\n- not enough space for locale information\r\n
+004118d8       98       ASCII                  R6031\r\n- Attempt to initialize the CRT more than once.\nThis indicates a bug in your application.\r\n
+0041193c       30       ASCII                  R6030\r\n- CRT not initialized\r\n
+0041195c       36       ASCII                  R6028\r\n- unable to initialize heap\r\n
+00411984       52       ASCII                  R6027\r\n- not enough space for lowio initialization\r\n
+004119bc       52       ASCII                  R6026\r\n- not enough space for stdio initialization\r\n
+004119f4       37       ASCII                  R6025\r\n- pure virtual function call\r\n
+00411a1c       52       ASCII                  R6024\r\n- not enough space for _onexit/atexit table\r\n
+00411a54       40       ASCII                  R6019\r\n- unable to open console device\r\n
+00411a80       32       ASCII                  R6018\r\n- unexpected heap error\r\n
+00411aa4       44       ASCII                  R6017\r\n- unexpected multithread lock error\r\n
+00411ad4       43       ASCII                  R6016\r\n- not enough space for thread data\r\n
+00411b00       149      ASCII                  \r\nThis application has requested the Runtime to terminate it in an unusual way.\nPlease contact the application's support team for more information.\r\n
+00411b98       43       ASCII                  R6009\r\n- not enough space for environment\r\n
+00411bc4       41       ASCII                  R6008\r\n- not enough space for arguments\r\n
+00411bf0       44       ASCII                  R6002\r\n- floating point support not loaded\r\n
+00411c20       36       ASCII                  Microsoft Visual C++ Runtime Library
+00411c50       22       ASCII                  <program name unknown>
+00411c68       25       ASCII                  Runtime Error!\n\nProgram: 
+00411c84       37       ASCII                  InitializeCriticalSectionAndSpinCount
+00411cac       12       ASCII                  kernel32.dll
+00411ccc       13       ASCII                  bad exception
+00411cdc       25       ASCII                   Complete Object Locator'
+00411cf8       28       ASCII                   Class Hierarchy Descriptor'
+00411d18       18       ASCII                   Base Class Array'
+00411d2c       27       ASCII                   Base Class Descriptor at (
+00411d48       17       ASCII                   Type Descriptor'
+00411d5c       27       ASCII                  `local static thread guard'
+00411d78       42       ASCII                  `managed vector copy constructor iterator'
+00411da4       40       ASCII                  `vector vbase copy constructor iterator'
+00411dd0       34       ASCII                  `vector copy constructor iterator'
+00411df4       32       ASCII                  `dynamic atexit destructor for '
+00411e18       26       ASCII                  `dynamic initializer for '
+00411e34       43       ASCII                  `eh vector vbase copy constructor iterator'
+00411e60       37       ASCII                  `eh vector copy constructor iterator'
+00411e88       36       ASCII                  `managed vector destructor iterator'
+00411eb0       37       ASCII                  `managed vector constructor iterator'
+00411ed8       28       ASCII                  `placement delete[] closure'
+00411ef8       26       ASCII                  `placement delete closure'
+00411f14       14       ASCII                  `omni callsig'
+00411f24       9        ASCII                   delete[]
+00411f30       6        ASCII                   new[]
+00411f38       35       ASCII                  `local vftable constructor closure'
+00411f5c       15       ASCII                  `local vftable'
+00411f6c       5        ASCII                  `RTTI
+00411f78       15       ASCII                  `udt returning'
+00411f88       26       ASCII                  `copy constructor closure'
+00411fa4       38       ASCII                  `eh vector vbase constructor iterator'
+00411fcc       31       ASCII                  `eh vector destructor iterator'
+00411fec       32       ASCII                  `eh vector constructor iterator'
+00412010       26       ASCII                  `virtual displacement map'
+0041202c       35       ASCII                  `vector vbase constructor iterator'
+00412050       28       ASCII                  `vector destructor iterator'
+00412070       29       ASCII                  `vector constructor iterator'
+00412090       28       ASCII                  `scalar deleting destructor'
+004120b0       29       ASCII                  `default constructor closure'
+004120d0       28       ASCII                  `vector deleting destructor'
+004120f0       18       ASCII                  `vbase destructor'
+00412104       8        ASCII                  `string'
+00412110       20       ASCII                  `local static guard'
+00412128       8        ASCII                  `typeof'
+00412134       7        ASCII                  `vcall'
+0041213c       9        ASCII                  `vbtable'
+00412148       9        ASCII                  `vftable'
+004121d0       8        ASCII                  operator
+004121f8       7        ASCII                   delete
+00412200       4        ASCII (undefined)       new
+00412208       11       ASCII                  __unaligned
+00412214       10       ASCII                  __restrict
+00412220       7        ASCII                  __ptr64
+00412228       9        ASCII                  __clrcall
+00412234       10       ASCII                  __fastcall
+00412240       10       ASCII                  __thiscall
+0041224c       9        ASCII                  __stdcall
+00412258       8        ASCII                  __pascal
+00412264       7        ASCII                  __cdecl
+0041226c       8        ASCII                  __based(
+00412478       23       ASCII                  GetProcessWindowStation
+00412490       25       ASCII                  GetUserObjectInformationA
+004124ac       18       ASCII                  GetLastActivePopup
+004124c0       15       ASCII                  GetActiveWindow
+004124d0       11       ASCII                  MessageBoxA
+004124dc       10       ASCII                  USER32.DLL
+00412cf0       8        ASCII                  HH:mm:ss
+00412cfc       19       ASCII                  dddd, MMMM dd, yyyy
+00412d10       8        ASCII                  MM/dd/yy
+00412d24       8        ASCII                  December
+00412d30       8        ASCII                  November
+00412d3c       7        ASCII                  October
+00412d44       9        ASCII                  September
+00412d50       6        ASCII                  August
+00412d58       4        ASCII (undefined)      July
+00412d60       4        ASCII (undefined)      June
+00412d68       5        ASCII                  April
+00412d70       5        ASCII                  March
+00412d78       8        ASCII                  February
+00412d84       7        ASCII                  January
+00412dbc       8        ASCII                  Saturday
+00412dc8       6        ASCII                  Friday
+00412dd0       8        ASCII                  Thursday
+00412ddc       9        ASCII                  Wednesday
+00412de8       7        ASCII                  Tuesday
+00412df0       6        ASCII                  Monday
+00412df8       6        ASCII                  Sunday
+00412e20       21       ASCII                  SunMonTueWedThuFriSat
+00412e38       36       ASCII                  JanFebMarAprMayJunJulAugSepOctNovDec
+00412e60       7        ASCII                  CONOUT$
+00412e68       15       ASCII                  string too long
+00412e78       23       ASCII                  invalid string position
+00412ef0       70       ASCII (undefined)      c:\src\games\GameTools\gameTools\JuicedConfig\Release\JuicedConfig.pdb
+00413c56       15       ASCII                  Direct3DCreate9
+00413c66       8        ASCII                  d3d9.dll
+00413c72       20       ASCII                  InitCommonControlsEx
+00413c88       12       ASCII                  COMCTL32.dll
+00413c96       12       ASCII                  KERNEL32.dll
+00413ca6       12       ASCII                  SendMessageW
+00413cb6       10       ASCII                  GetDlgItem
+00413cc4       11       ASCII                  LoadStringW
+00413cd2       16       ASCII                  GetDesktopWindow
+00413ce6       11       ASCII                  MessageBoxW
+00413cf4       12       ASCII                  EnableWindow
+00413d04       14       ASCII                  RegisterClassW
+00413d16       12       ASCII                  UpdateWindow
+00413d26       10       ASCII                  ShowWindow
+00413d34       8        ASCII                  SetFocus
+00413d40       11       ASCII                  FindWindowW
+00413d4e       11       ASCII                  LoadCursorW
+00413d5c       9        ASCII                  LoadIconW
+00413d68       10       ASCII                  LoadImageW
+00413d76       16       ASCII                  UnregisterClassW
+00413d8a       9        ASCII                  EndDialog
+00413d96       15       ASCII                  DialogBoxParamW
+00413da6       10       ASCII                  USER32.dll
+00413db4       14       ASCII                  GetStockObject
+00413dc4       9        ASCII                  GDI32.dll
+00413dd0       11       ASCII                  RegCloseKey
+00413dde       16       ASCII                  RegQueryValueExW
+00413df2       15       ASCII                  RegCreateKeyExW
+00413e04       14       ASCII                  RegSetValueExW
+00413e14       12       ASCII                  ADVAPI32.dll
+00413e24       14       ASCII                  CoUninitialize
+00413e36       16       ASCII                  CoCreateInstance
+00413e4a       12       ASCII                  CoInitialize
+00413e58       9        ASCII                  ole32.dll
+00413e62       12       ASCII                  OLEAUT32.dll
+00413e72       16       ASCII                  TerminateProcess
+00413e86       17       ASCII                  GetCurrentProcess
+00413e9a       24       ASCII                  UnhandledExceptionFilter
+00413eb6       27       ASCII                  SetUnhandledExceptionFilter
+00413ed4       17       ASCII                  IsDebuggerPresent
+00413ee8       14       ASCII                  RaiseException
+00413efa       14       ASCII                  GetProcAddress
+00413f0c       16       ASCII                  GetModuleHandleA
+00413f20       11       ASCII                  ExitProcess
+00413f2e       9        ASCII                  RtlUnwind
+00413f3a       15       ASCII                  GetCommandLineA
+00413f4c       8        ASCII                  HeapFree
+00413f58       13       ASCII                  GetVersionExA
+00413f68       9        ASCII                  HeapAlloc
+00413f74       14       ASCII                  GetProcessHeap
+00413f86       15       ASCII                  GetStartupInfoA
+00413f98       12       ASCII                  GetLastError
+00413fa8       11       ASCII                  TlsGetValue
+00413fb6       8        ASCII                  TlsAlloc
+00413fc2       11       ASCII                  TlsSetValue
+00413fd0       7        ASCII                  TlsFree
+00413fda       20       ASCII                  InterlockedIncrement
+00413ff2       12       ASCII                  SetLastError
+00414002       18       ASCII                  GetCurrentThreadId
+00414018       20       ASCII                  InterlockedDecrement
+00414030       9        ASCII                  WriteFile
+0041403c       12       ASCII                  GetStdHandle
+0041404c       18       ASCII                  GetModuleFileNameA
+00414062       21       ASCII                  DeleteCriticalSection
+0041407a       20       ASCII                  LeaveCriticalSection
+00414092       20       ASCII                  EnterCriticalSection
+004140aa       12       ASCII                  LoadLibraryA
+004140ba       25       ASCII                  InitializeCriticalSection
+004140d6       23       ASCII                  FreeEnvironmentStringsA
+004140f0       21       ASCII                  GetEnvironmentStrings
+00414108       23       ASCII                  FreeEnvironmentStringsW
+00414122       19       ASCII                  WideCharToMultiByte
+00414138       22       ASCII                  GetEnvironmentStringsW
+00414152       14       ASCII                  SetHandleCount
+00414164       11       ASCII                  GetFileType
+00414172       11       ASCII                  HeapDestroy
+00414180       10       ASCII                  HeapCreate
+0041418e       11       ASCII                  VirtualFree
+0041419c       23       ASCII                  QueryPerformanceCounter
+004141b6       12       ASCII                  GetTickCount
+004141c6       19       ASCII                  GetCurrentProcessId
+004141dc       23       ASCII                  GetSystemTimeAsFileTime
+004141f6       12       ASCII                  VirtualAlloc
+00414206       11       ASCII                  HeapReAlloc
+00414214       9        ASCII                  GetCPInfo
+00414220       6        ASCII                  GetACP
+0041422a       8        ASCII                  GetOEMCP
+00414236       15       ASCII                  IsValidCodePage
+00414248       5        ASCII                  Sleep
+00414250       14       ASCII                  SetFilePointer
+00414262       12       ASCII                  GetConsoleCP
+00414272       14       ASCII                  GetConsoleMode
+00414284       8        ASCII                  HeapSize
+00414290       19       ASCII                  MultiByteToWideChar
+004142a6       14       ASCII                  GetLocaleInfoA
+004142b8       14       ASCII                  GetStringTypeA
+004142ca       14       ASCII                  GetStringTypeW
+004142dc       12       ASCII                  LCMapStringA
+004142ec       12       ASCII                  LCMapStringW
+004142fc       12       ASCII                  SetStdHandle
+0041430c       13       ASCII                  WriteConsoleA
+0041431c       18       ASCII                  GetConsoleOutputCP
+00414332       13       ASCII                  WriteConsoleW
+00414342       11       ASCII                  CreateFileA
+00414350       11       ASCII                  CloseHandle
+0041435e       16       ASCII                  FlushFileBuffers
+0041573e       26       ASCII (undefined)                                
+0041581e       26       ASCII                  abcdefghijklmnopqrstuvwxyz
+0041583e       26       ASCII                  ABCDEFGHIJKLMNOPQRSTUVWXYZ
+00415942       26       ASCII (undefined)                                
+00415a29       26       ASCII                  abcdefghijklmnopqrstuvwxyz
+00415a49       26       ASCII                  ABCDEFGHIJKLMNOPQRSTUVWXYZ
+00429f32       8        Unicode                Settings
+00429f44       15       Unicode                Troubleshooting
+00429f64       7        Unicode                Display
+00429f74       15       Unicode                Display Adapter
+00429f94       12       Unicode                Display Mode
+00429fae       12       Unicode                Antialiasing
+00429fc8       16       Unicode                Quality Level %d
+00429fea       8        Unicode                Windowed
+00429ffc       10       Unicode                Widescreen
+0042a018       17       Unicode                Reset To Defaults
+0042a03c       6        Unicode                Cancel
+0042a04a       5        Unicode                Video
+0042a056       7        Unicode                Shaders
+0042a066       5        Unicode                Audio
+0042a072       6        Unicode                Speech
+0042a080       5        Unicode                Music
+0042a08c       15       Unicode                Hardware Mixing
+0042a0ac       9        Unicode                All Audio
+0042a0c0       10       Unicode                Shader 1.0
+0042a0d6       10       Unicode                Shader 2.0
+0042a0ec       11       Unicode                All Shaders
+0042a104       31       Unicode                No Shaders, Fixed Function Only
+0042a144       58       Unicode                Your selection needs to be validated, press OK to proceed.
+0042a1ba       70       Unicode                Unable to validate your selection. Please select a smaller resolution.
+0042a248       42       Unicode                Your selection was validated successfully.
+0042a29e       156      Unicode                You need to install DirectX9.0b runtime or better  on this computer\nin order for Juiced to work. You can download this from\nhttp://www.microsoft.com/directx
+0042a3d8       47       Unicode                Unable to run. Shader 3 graphics card required.
+0042a438       10       Unicode                Paramètres
+0042a44e       9        Unicode                Dépannage
+0042a462       9        Unicode                Affichage
+0042a476       15       Unicode                Carte graphique
+0042a496       16       Unicode                Mode d'affichage
+0042a4b8       13       Unicode                Anticrénelage
+0042a4d4       20       Unicode                Niveau de qualité %d
+0042a4fe       12       Unicode                Mode fenêtré
+0042a518       11       Unicode                Écran large
+0042a536       18       Unicode                Valeurs par défaut
+0042a55c       7        Unicode                Annuler
+0042a56c       5        Unicode                Vidéo
+0042a578       9        Unicode                Nuanceurs
+0042a58c       5        Unicode                Audio
+0042a598       4        Unicode                Voix
+0042a5a2       7        Unicode                Musique
+0042a5b2       15       Unicode                Mixage matériel
+0042a5d2       12       Unicode                Tout l'audio
+0042a5ec       10       Unicode                Shader 1.0
+0042a602       10       Unicode                Shader 2.0
+0042a618       18       Unicode                Tous les nuanceurs
+0042a63e       40       Unicode                Aucun nuanceur, fonction fixe uniquement
+0042a690       62       Unicode                La sélection doit être validée. Cliquer sur OK pour continuer.
+0042a70e       76       Unicode                Impossible de valider la sélection. Sélectionner une résolution plus faible.
+0042a7a8       27       Unicode                La sélection a été validée.
+0042a7e0       190      Unicode                Pour fonctionner correctement sur cet ordinateur, Juiced nécessite l'installation de\nDirectX9.0b ou plus récent. Ce programme peut être téléchargé à l'adresse  http:www.microsoft.com/directx
+0042a95e       55       Unicode                Lancement impossible. Carte graphique Shader 3 requise.
+0042a9ce       13       Unicode                Einstellungen
+0042a9ea       18       Unicode                Problembeseitigung
+0042aa10       7        Unicode                Anzeige
+0042aa20       12       Unicode                Anzeigegerät
+0042aa3a       12       Unicode                Anzeigemodus
+0042aa54       13       Unicode                Anti-Aliasing
+0042aa70       17       Unicode                Qualitätsstufe %d
+0042aa94       13       Unicode                Fenster-Modus
+0042aab0       9        Unicode                Breitbild
+0042aaca       8        Unicode                Standard
+0042aadc       9        Unicode                Abbrechen
+0042aaf0       6        Unicode                Grafik
+0042aafe       6        Unicode                Shader
+0042ab0c       5        Unicode                Audio
+0042ab18       7        Unicode                Sprache
+0042ab28       5        Unicode                Musik
+0042ab34       15       Unicode                Hardware-Mixing
+0042ab54       8        Unicode                Kein Ton
+0042ab66       10       Unicode                Shader 1.0
+0042ab7c       10       Unicode                Shader 2.0
+0042ab92       11       Unicode                Alle Shader
+0042abaa       13       Unicode                Keine Shader.
+0042abc6       51       Unicode                Deine Auswahl muss bestätigt werden, weiter mit OK.
+0042ac2e       78       Unicode                Die Auswahl kann nicht bestätigt werden. Bitte wähle eine geringere Auflösung.
+0042accc       42       Unicode                Deine Auswahl wurde erfolgreich bestätigt.
+0042ad22       160      Unicode                Du musst DirectX 9.0b oder höher auf deinem\nComputer installieren, damit Juiced funktionert.\nDu kannst DirectX hier erunterladen: http:www.microsoft.com/directx
+0042ae64       59       Unicode                Kann nicht gestartet werden. Shader 3 Grafikkarte benötigt.
+0042aedc       12       Unicode                Impostazioni
+0042aef6       24       Unicode                Risoluzione dei problemi
+0042af28       15       Unicode                Visualizzazione
+0042af48       12       Unicode                Scheda video
+0042af62       24       Unicode                Modalità visualizzazione
+0042af94       10       Unicode                Anti-alias
+0042afaa       18       Unicode                Livello qualità %d
+0042afd0       8        Unicode                Finestra
+0042afe2       14       Unicode                Schermo intero
+0042b006       22       Unicode                Ripristina predefiniti
+0042b034       7        Unicode                Annulla
+0042b044       5        Unicode                Video
+0042b050       13       Unicode                Ombreggiatori
+0042b06c       5        Unicode                Audio
+0042b078       7        Unicode                Dialogo
+0042b088       6        Unicode                Musica
+0042b096       17       Unicode                Mixaggio hardware
+0042b0ba       14       Unicode                Audio completo
+0042b0d8       17       Unicode                Ombreggiatore 1.0
+0042b0fc       17       Unicode                Ombreggiatore 2.0
+0042b120       23       Unicode                Tutti gli ombreggiatori
+0042b150       41       Unicode                Nessun ombreggiatore, solo funzione fissa
+0042b1a4       51       Unicode                Conferma la tua selezione: premi OK per proseguire.
+0042b20c       71       Unicode                Impossibile confermare la tua selezione. Scegli una risoluzione minore.
+0042b29c       50       Unicode                La tua selezione è stata confermata correttamente.
+0042b302       125      Unicode                Devi installare DirectX9.0b o superiore su questo computer\nper giocare a Juiced. Puoi scaricarla da www.microsoft.com/directx
+0042b3fe       59       Unicode                Impossibile avviare. È richiesta una scheda video Shader 3.
+0042b476       13       Unicode                Configuración
+0042b494       21       Unicode                Solución de problemas
+0042b4c0       8        Unicode                Pantalla
+0042b4d2       23       Unicode                Controlador de pantalla
+0042b502       13       Unicode                Modo Pantalla
+0042b51e       12       Unicode                Antialiasing
+0042b538       19       Unicode                Nivel de calidad %d
+0042b560       12       Unicode                Modo ventana
+0042b57a       17       Unicode                Pantalla completa
+0042b59e       7        Unicode                Aceptar
+0042b5ae       14       Unicode                Predeterminado
+0042b5cc       8        Unicode                Cancelar
+0042b5de       5        Unicode                Vídeo
+0042b5ea       7        Unicode                Shaders
+0042b5fa       6        Unicode                Sonido
+0042b608       8        Unicode                Diálogos
+0042b61a       6        Unicode                Música
+0042b628       19       Unicode                Mezcla por hardware
+0042b650       11       Unicode                Todo sonido
+0042b668       10       Unicode                Shader 1.0
+0042b67e       10       Unicode                Shader 2.0
+0042b694       12       Unicode                Todo Shaders
+0042b6ae       30       Unicode                Sin Shaders, sólo función fija
+0042b6ec       61       Unicode                Tu selección necesita ser validada, presiona OK para proceder
+0042b768       73       Unicode                Imposible validar tu selección. Por favor selecciona una resolución menor
+0042b7fc       39       Unicode                Tu selección ha sido validada con éxito
+0042b84c       148      Unicode                Necesitas tener instalado DirectX9.0b o superior en tu equipo para poder arrancar Juiced. Si lo deseas puedes escargartelo www.microsoft.com/directx
+0042b976       63       Unicode                No se puede ejecutar. Se necesita una tarjeta gráfica Shader 3.
+0042b9f6       9        Unicode                ?????????
+0042ba0a       15       Unicode                ??????? ???????
+0042ba2a       7        Unicode                ???????
+0042ba3a       7        Unicode                ???????
+0042ba4a       13       Unicode                ????? ???????
+0042ba68       11       Unicode                ???????????
+0042ba80       19       Unicode                ??????? ???????? %d
+0042baa8       13       Unicode                ??????? ?????
+0042bac4       20       Unicode                ?????????????? ?????
+0042baf4       12       Unicode                ?? ?????????
+0042bb0e       6        Unicode                ??????
+0042bb1c       5        Unicode                ?????
+0042bb28       7        Unicode                ???????
+0042bb38       5        Unicode                ?????
+0042bb44       4        Unicode                ????
+0042bb4e       6        Unicode                ??????
+0042bb5c       17       Unicode                ???. ????????????
+0042bb80       9        Unicode                ??? ?????
+0042bb94       11       Unicode                ??????? 1.0
+0042bbac       11       Unicode                ??????? 2.0
+0042bbc4       11       Unicode                ??? ???????
+0042bbdc       26       Unicode                ??? ????????????? ????????
+0042bc12       65       Unicode                ?????? ????? ??????????? ???????? ????????? ????????. ??????? OK.
+0042bc96       82       Unicode                ?????? ???? ? ?????????? ??????????? ??????????. ???????? ????? ?????? ??????????.
+0042bd3c       38       Unicode                ???????? ???????? ??????????? ???????.
+0042bd8a       136      Unicode                ??? ??????? ???? ?????????? ???????\n?????????????? DirectX9.0c ??? ????. ????????? DirectX ????? ?????:\nhttp://www.microsoft.com/directx
+0042be9c       65       Unicode                ?????? ??????????. ????????? ?????????? ? ?????????? ???????? 3.0
+0042bf20       9        Unicode                Nastavení
+0042bf34       8        Unicode                Nápoveda
+0042bf46       9        Unicode                Zobrazení
+0042bf5a       14       Unicode                Grafická karta
+0042bf78       9        Unicode                Rozlišení
+0042bf8c       12       Unicode                Antialiasing
+0042bfa6       17       Unicode                Úroven kvality %d
+0042bfca       6        Unicode                V okne
+0042bfd8       10       Unicode                Širokoúhlý
+0042bff6       17       Unicode                Zpet na defaultní
+0042c01a       6        Unicode                Zrušit
+0042c028       7        Unicode                Grafika
+0042c038       7        Unicode                Shadery
+0042c048       5        Unicode                Audio
+0042c054       4        Unicode                Hlas
+0042c05e       5        Unicode                Hudba
+0042c06a       19       Unicode                Hardwarové mixování
+0042c092       15       Unicode                Kompletní audio
+0042c0b2       10       Unicode                Shader 1.0
+0042c0c8       10       Unicode                Shader 2.0
+0042c0de       15       Unicode                Všechny shadery
+0042c0fe       30       Unicode                Žádné shadery, pouze funkcnost
+0042c13c       52       Unicode                Váš výber bude overen, stisknete OK pro pokracování.
+0042c1a6       48       Unicode                Nelze overit váš výber. Vyberte nižší nastavení.
+0042c208       29       Unicode                Váš výber byl úspešne overen.
+0042c244       148      Unicode                Pro správnou funkcnost hry Juiced 2 musíte nainstalovat\nnejnovejší verzi DirectX9.0c. Mužete ji stáhnout ze stránky\nhttp://www.microsoft.com/directx
+0042c36e       59       Unicode                Nelze spustit. Vyžaduje grafickou kartu s Pixel Shader 3.0.
+0042c3e6       10       Unicode                Ustawienia
+0042c3fc       23       Unicode                Rozwiazywanie problemów
+0042c42c       5        Unicode                Ekran
+0042c438       23       Unicode                Urzadzenie wyswietlania
+0042c468       17       Unicode                Tryb wyswietlania
+0042c48c       12       Unicode                Antyaliasing
+0042c4a6       17       Unicode                Poziom jakosci %d
+0042c4ca       7        Unicode                W oknie
+0042c4da       12       Unicode                Panoramiczny
+0042c4fa       17       Unicode                Przywróc domyslne
+0042c51e       6        Unicode                Anuluj
+0042c52c       7        Unicode                Grafika
+0042c53c       7        Unicode                Shadery
+0042c54c       6        Unicode                Dzwiek
+0042c55a       7        Unicode                Dialogi
+0042c56a       6        Unicode                Muzyka
+0042c578       20       Unicode                Miksowanie sprzetowe
+0042c5a2       14       Unicode                Calosc dzwieku
+0042c5c0       10       Unicode                Shader 1.0
+0042c5d6       10       Unicode                Shader 2.0
+0042c5ec       17       Unicode                Wszystkie shadery
+0042c610       38       Unicode                Brak shaderów, tylko funkcje okreslone
+0042c65e       64       Unicode                Twój wybór musi zostac potwierdzony. Nacisnij OK by kontynuowac.
+0042c6e0       62       Unicode                Potwierdzenie wyboru niemozliwe. Wybierz nizsza rozdzielczosc.
+0042c75e       19       Unicode                Wybór potwierdzony.
+0042c786       141      Unicode                Musisz zainstalowac biblioteki DirectX9.0c lub nowsze\naby móc uruchomic Juiced. Mozesz je pobrac spod adresu\nhttp://www.microsoft.com/directx
+0042c8a2       49       Unicode                Uruchomienie niemozliwe. Wymagana karta Shader 3.
+0042c97e       14       Unicode                StringFileInfo
+0042c9a2       8        Unicode                080904b0
+0042c9ba       11       Unicode                CompanyName
+0042c9d4       11       Unicode                Juice Games
+0042c9f2       15       Unicode                FileDescription
+0042ca14       18       Unicode                Juiced2_HIN Config
+0042ca42       11       Unicode                FileVersion
+0042ca5c       10       Unicode                1, 0, 0, 3
+0042ca7a       12       Unicode                InternalName
+0042ca94       17       Unicode                Juiced2HIN Config
+0042cabe       14       Unicode                LegalCopyright
+0042cadc       30       Unicode                Copyright (C) Juice Games 2007
+0042cb22       16       Unicode                OriginalFilename
+0042cb44       17       Unicode                Juiced2Config.exe
+0042cb6e       11       Unicode                ProductName
+0042cb88       13       Unicode                Juiced2Config
+0042cbaa       14       Unicode                ProductVersion
+0042cbc8       10       Unicode                1, 0, 0, 2
+0042cbe6       11       Unicode                VarFileInfo
+0042cc06       11       Unicode                Translation
+0042cc24       512      ASCII (undefined)      <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">\r\n   <ms_asmv2:trustInfo xmlns:ms_asmv2="urn:schemas-microsoft-com:asm.v2">\r\n      <ms_asmv2:security>\r\n         <ms_asmv2:requestedPrivileges>\r\n            <ms_asmv2:requestedExecutionLevel level="asInvoker" uiAccess="false"></ms_asmv2:requestedExecutionLevel>\r\n         </ms_asmv2:requestedPrivileges>\r\n      </ms_asmv2:security>\r\n   </ms_asmv2:trustInfo>\r\n</assembly>PPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADD

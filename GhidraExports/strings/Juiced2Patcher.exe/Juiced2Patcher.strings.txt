@@ -1,0 +1,178 @@
+Address        Length   Type                   String
+----------------------------------------------------------------------------------------------------
+0040004d       44       ASCII (undefined)      !This program cannot be run in DOS mode.\r\r\n$
+0040020f       7        ASCII (undefined)      `.rdata
+00400237       6        ASCII (undefined)      @.data
+004011a1       4        ASCII (undefined)      T$ j
+004011b5       5        ASCII (undefined)      L$ Qj
+004011d0       4        ASCII (undefined)      D$DD
+00404cab       4        ASCII (undefined)      ueSj
+004054af       9        ASCII (undefined)      URPQQh0U@
+004055c5       4        ASCII (undefined)      SVWj
+00405c81       4        ASCII (undefined)      FVSj
+00406a9b       5        ASCII (undefined)      SVWUj
+00408164       14       ASCII                  CorExitProcess
+00408174       11       ASCII                  mscoree.dll
+00408180       14       ASCII                  runtime error 
+00408194       13       ASCII                  TLOSS error\r\n
+004081a4       12       ASCII                  SING error\r\n
+004081b4       14       ASCII                  DOMAIN error\r\n
+004081c8       154      ASCII                  R6034\r\nAn application has made an attempt to load the C runtime library incorrectly.\nPlease contact the application's support team for more information.\r\n
+00408268       246      ASCII                  R6033\r\n- Attempt to use MSIL code from this assembly during native code initialization\nThis indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.\r\n
+00408360       50       ASCII                  R6032\r\n- not enough space for locale information\r\n
+00408398       98       ASCII                  R6031\r\n- Attempt to initialize the CRT more than once.\nThis indicates a bug in your application.\r\n
+004083fc       30       ASCII                  R6030\r\n- CRT not initialized\r\n
+0040841c       36       ASCII                  R6028\r\n- unable to initialize heap\r\n
+00408444       52       ASCII                  R6027\r\n- not enough space for lowio initialization\r\n
+0040847c       52       ASCII                  R6026\r\n- not enough space for stdio initialization\r\n
+004084b4       37       ASCII                  R6025\r\n- pure virtual function call\r\n
+004084dc       52       ASCII                  R6024\r\n- not enough space for _onexit/atexit table\r\n
+00408514       40       ASCII                  R6019\r\n- unable to open console device\r\n
+00408540       32       ASCII                  R6018\r\n- unexpected heap error\r\n
+00408564       44       ASCII                  R6017\r\n- unexpected multithread lock error\r\n
+00408594       43       ASCII                  R6016\r\n- not enough space for thread data\r\n
+004085c0       149      ASCII                  \r\nThis application has requested the Runtime to terminate it in an unusual way.\nPlease contact the application's support team for more information.\r\n
+00408658       43       ASCII                  R6009\r\n- not enough space for environment\r\n
+00408684       41       ASCII                  R6008\r\n- not enough space for arguments\r\n
+004086b0       44       ASCII                  R6002\r\n- floating point support not loaded\r\n
+004086e0       36       ASCII                  Microsoft Visual C++ Runtime Library
+00408710       22       ASCII                  <program name unknown>
+00408728       25       ASCII                  Runtime Error!\n\nProgram: 
+00408744       7        ASCII                  .mixcrt
+0040874c       13       ASCII                  EncodePointer
+0040875c       12       ASCII                  KERNEL32.DLL
+0040876c       13       ASCII                  DecodePointer
+0040877c       7        ASCII                  FlsFree
+00408784       11       ASCII                  FlsSetValue
+00408790       11       ASCII                  FlsGetValue
+0040879c       8        ASCII                  FlsAlloc
+004087a8       37       ASCII                  InitializeCriticalSectionAndSpinCount
+004087d0       12       ASCII                  kernel32.dll
+004087e0       23       ASCII                  GetProcessWindowStation
+004087f8       25       ASCII                  GetUserObjectInformationA
+00408814       18       ASCII                  GetLastActivePopup
+00408828       15       ASCII                  GetActiveWindow
+00408838       11       ASCII                  MessageBoxA
+00408844       10       ASCII                  USER32.DLL
+004090e0       8        ASCII                  HH:mm:ss
+004090ec       19       ASCII                  dddd, MMMM dd, yyyy
+00409100       8        ASCII                  MM/dd/yy
+00409114       8        ASCII                  December
+00409120       8        ASCII                  November
+0040912c       7        ASCII                  October
+00409134       9        ASCII                  September
+00409140       6        ASCII                  August
+00409148       4        ASCII (undefined)      July
+00409150       4        ASCII (undefined)      June
+00409158       5        ASCII                  April
+00409160       5        ASCII                  March
+00409168       8        ASCII                  February
+00409174       7        ASCII                  January
+004091ac       8        ASCII                  Saturday
+004091b8       6        ASCII                  Friday
+004091c0       8        ASCII                  Thursday
+004091cc       9        ASCII                  Wednesday
+004091d8       7        ASCII                  Tuesday
+004091e0       6        ASCII                  Monday
+004091e8       6        ASCII                  Sunday
+0040920c       21       ASCII                  SunMonTueWedThuFriSat
+00409224       36       ASCII                  JanFebMarAprMayJunJulAugSepOctNovDec
+004092b0       54       ASCII (undefined)      c:\Src\games\Juiced2Patcher\release\Juiced2Patcher.pdb
+004096be       5        ASCII                  Sleep
+004096c6       20       ASCII                  GetCurrentDirectoryA
+004096de       9        ASCII                  CopyFileA
+004096ea       14       ASCII                  CreateProcessA
+004096fa       12       ASCII                  KERNEL32.dll
+0040970a       15       ASCII                  GetCommandLineA
+0040971c       8        ASCII                  HeapFree
+00409728       13       ASCII                  GetVersionExA
+00409738       9        ASCII                  HeapAlloc
+00409744       14       ASCII                  GetProcessHeap
+00409756       16       ASCII                  TerminateProcess
+0040976a       17       ASCII                  GetCurrentProcess
+0040977e       24       ASCII                  UnhandledExceptionFilter
+0040979a       27       ASCII                  SetUnhandledExceptionFilter
+004097b8       17       ASCII                  IsDebuggerPresent
+004097cc       14       ASCII                  GetProcAddress
+004097de       16       ASCII                  GetModuleHandleA
+004097f2       11       ASCII                  ExitProcess
+00409800       9        ASCII                  WriteFile
+0040980c       12       ASCII                  GetStdHandle
+0040981c       18       ASCII                  GetModuleFileNameA
+00409832       23       ASCII                  FreeEnvironmentStringsA
+0040984c       21       ASCII                  GetEnvironmentStrings
+00409864       23       ASCII                  FreeEnvironmentStringsW
+0040987e       19       ASCII                  WideCharToMultiByte
+00409894       12       ASCII                  GetLastError
+004098a4       22       ASCII                  GetEnvironmentStringsW
+004098be       14       ASCII                  SetHandleCount
+004098d0       11       ASCII                  GetFileType
+004098de       15       ASCII                  GetStartupInfoA
+004098f0       21       ASCII                  DeleteCriticalSection
+00409908       11       ASCII                  TlsGetValue
+00409916       8        ASCII                  TlsAlloc
+00409922       11       ASCII                  TlsSetValue
+00409930       7        ASCII                  TlsFree
+0040993a       20       ASCII                  InterlockedIncrement
+00409952       12       ASCII                  SetLastError
+00409962       18       ASCII                  GetCurrentThreadId
+00409978       20       ASCII                  InterlockedDecrement
+00409990       11       ASCII                  HeapDestroy
+0040999e       10       ASCII                  HeapCreate
+004099ac       11       ASCII                  VirtualFree
+004099ba       23       ASCII                  QueryPerformanceCounter
+004099d4       12       ASCII                  GetTickCount
+004099e4       19       ASCII                  GetCurrentProcessId
+004099fa       23       ASCII                  GetSystemTimeAsFileTime
+00409a14       20       ASCII                  LeaveCriticalSection
+00409a2c       20       ASCII                  EnterCriticalSection
+00409a44       12       ASCII                  LoadLibraryA
+00409a54       25       ASCII                  InitializeCriticalSection
+00409a70       9        ASCII                  GetCPInfo
+00409a7c       6        ASCII                  GetACP
+00409a86       8        ASCII                  GetOEMCP
+00409a92       15       ASCII                  IsValidCodePage
+00409aa4       12       ASCII                  VirtualAlloc
+00409ab4       11       ASCII                  HeapReAlloc
+00409ac2       9        ASCII                  RtlUnwind
+00409ace       8        ASCII                  HeapSize
+00409ada       19       ASCII                  MultiByteToWideChar
+00409af0       14       ASCII                  GetLocaleInfoA
+00409b02       12       ASCII                  LCMapStringA
+00409b12       12       ASCII                  LCMapStringW
+00409b22       14       ASCII                  GetStringTypeA
+00409b34       14       ASCII                  GetStringTypeW
+0040a4de       26       ASCII (undefined)                                
+0040a5be       26       ASCII                  abcdefghijklmnopqrstuvwxyz
+0040a5de       26       ASCII                  ABCDEFGHIJKLMNOPQRSTUVWXYZ
+0040a6e2       26       ASCII (undefined)                                
+0040a7c9       26       ASCII                  abcdefghijklmnopqrstuvwxyz
+0040a7e9       26       ASCII                  ABCDEFGHIJKLMNOPQRSTUVWXYZ
+0040acc0       16       ASCII                  \Juiced2_HIN.exe
+0040acd4       20       ASCII                  \Juiced2_HIN.exe.cfg
+0040acec       15       ASCII                  \J2Launcher.exe
+0040c2ce       14       Unicode                StringFileInfo
+0040c2f2       8        Unicode                080904b0
+0040c30a       11       Unicode                CompanyName
+0040c324       16       Unicode                Juice Games Ltd.
+0040c34e       15       Unicode                FileDescription
+0040c370       20       Unicode                Juiced2P Application
+0040c3a2       11       Unicode                FileVersion
+0040c3bc       10       Unicode                1, 0, 0, 1
+0040c3da       12       Unicode                InternalName
+0040c3f4       14       Unicode                Juiced2Patcher
+0040c41a       14       Unicode                LegalCopyright
+0040c438       34       Unicode                Copyright Juice Games Ltd (C) 2007
+0040c486       16       Unicode                OriginalFilename
+0040c4a8       18       Unicode                Juiced2Patcher.exe
+0040c4d6       11       Unicode                ProductName
+0040c4f0       20       Unicode                Juiced2P Application
+0040c522       14       Unicode                ProductVersion
+0040c540       10       Unicode                1, 0, 0, 1
+0040c55e       11       Unicode                VarFileInfo
+0040c57e       11       Unicode                Translation
+0040c59c       512      ASCII (undefined)      <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><ms_asmv2:trustInfo xmlns:ms_asmv2="urn:schemas-microsoft-com:asm.v2"><ms_asmv2:security><ms_asmv2:requestedPrivileges>\r\n        <ms_asmv2:requestedExecutionLevel level="requireAdministrator" uiAccess="true"></ms_asmv2:requestedExecutionLevel>\r\n      </ms_asmv2:requestedPrivileges></ms_asmv2:security></ms_asmv2:trustInfo></assembly>PPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGX
+0040c79d       512      ASCII (undefined)      PADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXX
+0040c99e       512      ASCII (undefined)      ADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXP
+0040cb9f       512      ASCII (undefined)      DDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPA
+0040cda0       512      ASCII (undefined)      DINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPAD
