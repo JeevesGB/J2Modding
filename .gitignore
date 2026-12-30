@@ -1,8 +1,8 @@
 # functions
-GhidraExports/functions/J2Launcher.exe/
-GhidraExports/functions/Juiced2Config.exe/
-GhidraExports/functions/Juiced2_HIN.exe/
-GhidraExports/functions/Juiced2Patcher.exe/
+#GhidraExports/functions/J2Launcher.exe/
+#GhidraExports/functions/Juiced2Config.exe/
+#GhidraExports/functions/Juiced2_HIN.exe/
+#GhidraExports/functions/Juiced2Patcher.exe/
 
 # strings
 #GhidraExports/strings/J2Launcher.exe/
