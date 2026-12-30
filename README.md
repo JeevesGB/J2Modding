@@ -1,12 +1,5 @@
 # Juiced 2 Modding
 
-Functions and Strings pulled from ghidra using these scripts.
-
-[Analysis](Docs/ANALYSIS.md)
-
-
-# Juiced 2 Modding
-
 Tools, Ghidra scripts, and analysis notes for reverse-engineering and modding **Juiced 2** (THQ / Juice Games).
 
 This repository collects:
@@ -14,7 +7,7 @@ This repository collects:
 - Ghidra scripts used to extract strings and decompile functions from the game binaries
 - Exported function dumps and string tables (`GhidraExports/`)
 - Analysis notes (`Docs/ANALYSIS.md`)
-- Related tools (`Tools/`) such as JFSEdit and J2OBJ for working with the game’s archive format
+- Related tools (`Tools/`) for archives, car models, and save games
 
 > **Note:** This is research / reverse-engineering material. Nothing here has been thoroughly tested in-game unless explicitly stated. Always back up your game files and saves before experimenting.
 
@@ -24,7 +17,7 @@ This repository collects:
 |------|-------------|
 | `Docs/` | Analysis notes (start with [`ANALYSIS.md`](Docs/ANALYSIS.md)) |
 | `GhidraExports/` | Extracted strings and decompiled functions from the various executables |
-| `Tools/` | Supporting tools (JFSEdit, J2OBJ, etc.) for `.jfs` / `.jfshdr` archives |
+| `Tools/` | Supporting tools (JFS Studio, J2OBJ, save editor) |
 | `README.md` | This file |
 
 ## The Binaries
@@ -37,6 +30,66 @@ This repository collects:
 | `Juiced2Patcher.exe` | ~178 | Update / patch helper |
 
 See [`Docs/ANALYSIS.md`](Docs/ANALYSIS.md) for how these programs interact, known command-line options, save-game layout, archives, and suggested next steps.
+
+## Tools Overview
+
+Everything lives under `Tools/`.
+
+### JFS Studio (`Tools/JFSEdit/`)
+
+An archive browser and script editor for Juiced 2’s `.jfs` / `.jfshdr` pair.
+
+**What it does**
+- Opens a `.jfs` archive (index file must sit next to it) or a folder of already-extracted files
+- Resolves real filenames from a built-in list of ~14,750 hashed names
+- Decompiles binary scripts to editable text and recompiles them on save
+- Edits plain / UTF-16 text; shows other files as a read-only hex view
+- Syntax highlighting, find/replace, search-across-files, line numbers, tabs
+
+**Requirements**
+- Windows
+- Python 3 (3.13 recommended)
+- PyQt6 6.8.1
+
+```bash
+python -m pip install PyQt6==6.8.1 PyQt6-Qt6==6.8.2
+python src\main.py
+```
+
+Or double-click `build.bat` to produce a standalone `dist\JFS Studio.exe`.
+
+See the full [JFS Studio README](Tools/JFSEdit/README.md) for shortcuts, backups, name-list handling, and script editing notes.
+
+### J2OBJ (`Tools/J2OBJ/`)
+
+Converts Juiced 2 car models to Wavefront OBJ.
+
+**How to use**
+1. Run the tool.
+2. Choose the input folder (original car data).
+3. Choose the output folder.
+4. Click Convert.
+
+**Notes / known issues**
+- Converting the full set takes a long time and produces ~4 GB of output.
+- Load the result in Blender and set glass materials to Alpha Blend.
+- Wheels sometimes appear as separate files instead of being attached.
+- Colours are not applied (models come out white).
+
+See the [J2OBJ README](Tools/J2OBJ/README.md).
+
+### Juiced 2 Save Editor (`Tools/juiced2-save-editor.html`)
+
+A single-file, browser-based editor for `.jgsf` saves.
+
+**What it can do**
+- Drag-and-drop or choose a `.jgsf` file
+- Validates the `RGMH` header, game ID, size, and checksum
+- Shows the save thumbnail, title, and level info
+- Lets you edit **cash** and the **save title**
+- Recalculates the checksum and downloads the modified save
+
+Open the HTML file in any modern browser. Keep a backup of the original save.
 
 ## Ghidra Scripts
 
@@ -51,15 +104,14 @@ Extracts both defined and undefined strings from the current program and writes 
 - Optionally includes undefined (raw memory) strings (`INCLUDE_UNDEFINED`)
 - Filters to printable ASCII / Unicode
 - Outputs a tabular text file: `Address | Length | Type | String`
-- Asks for an output folder interactively (or can be adapted for headless use)
+- Asks for an output folder interactively
 
 **Typical usage**
 1. Open the target executable in Ghidra and let analysis finish.
-2. Run the script from the Script Manager (`Tools → Extract All Strings` if the menu path is registered).
-3. Choose an output directory. The script writes `<programname>.strings.txt`.
+2. Run the script from the Script Manager.
+3. Choose an output directory → `<programname>.strings.txt` is written.
 
-###### ExtractAllStrings.java
-```
+```java
 // ExtractAllStrings.java
 //@category Strings
 //@menupath Tools.Extract All Strings
@@ -256,10 +308,7 @@ public class ExtractAllStrings extends GhidraScript {
         return true;
     }
 }
-
 ```
-
-
 
 ### 2. `ExportFunctionsToC.java`
 
@@ -285,8 +334,7 @@ analyzeHeadless /path/to/project ProjectName \
   -postScript ExportFunctionsToC.java /path/to/output/folder
 ```
 
-###### ExportFunctionsToC.java
-```
+```java
 // Decompiles every function and writes each one to its own .c file.
 // Also writes index.csv listing address, name, size, file and status.
 //@category Export
@@ -371,18 +419,20 @@ public class ExportFunctionsToC extends GhidraScript {
                 + (monitor.isCancelled() ? ", cancelled early" : ""));
     }
 }
-
 ```
 
 ## Quick Start for New Contributors
 
 1. Clone the repo.
 2. Read [`Docs/ANALYSIS.md`](Docs/ANALYSIS.md) for the current state of knowledge (command-line flags, save format, archives, registry keys, etc.).
-3. If you want to re-run the extraction yourself:
+3. Try the tools:
+   - Open `Tools/juiced2-save-editor.html` in a browser and edit a backup `.jgsf`.
+   - Run JFS Studio to browse/edit a `.jfs` archive.
+   - Convert a car model with J2OBJ if you want to look at meshes.
+4. If you want to re-run the Ghidra extraction yourself:
    - Import the relevant `.exe` into a fresh Ghidra project.
    - Run auto-analysis.
    - Execute the two scripts above.
-4. Explore `Tools/` for utilities that already understand the game’s `.jfs` / `.jfshdr` archive format.
 
 ## Known Interesting Areas (from analysis)
 
@@ -409,4 +459,3 @@ Pull requests that add analysis notes, cleaner exports, or working tools are wel
 ## Disclaimer
 
 This project is for educational and research purposes. The original game is commercial software. Do not redistribute copyrighted game binaries or assets.
-
