@@ -1,0 +1,17 @@
+// ATL::AtlMultiply<unsigned_long> at 0055eaa5
+
+/* Library Function - Single Match
+    long __cdecl ATL::AtlMultiply<unsigned long>(unsigned long *,unsigned long,unsigned long)
+   
+   Library: Visual Studio 2008 Release */
+
+long __cdecl ATL::AtlMultiply<unsigned_long>(ulong *param_1,ulong param_2,ulong param_3)
+
+{
+  if ((int)((ulonglong)param_2 * (ulonglong)param_3 >> 0x20) != 0) {
+    return -0x7ff8ffa9;
+  }
+  *param_1 = (ulong)((ulonglong)param_2 * (ulonglong)param_3);
+  return 0;
+}
+

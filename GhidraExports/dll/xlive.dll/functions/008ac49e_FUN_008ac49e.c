@@ -1,0 +1,21 @@
+// FUN_008ac49e at 008ac49e
+
+void __thiscall FUN_008ac49e(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined1 local_408 [1024];
+  uint local_8;
+  
+  local_8 = DAT_00a647e0 ^ (uint)&stack0xfffffffc;
+  iVar1 = FUN_009cfaf1(param_2,local_408,0x400);
+  if (-1 < iVar1) {
+    iVar1 = FUN_009c9395(local_408);
+    if (-1 < iVar1) {
+      FUN_0094a43a(*(undefined4 *)(param_1 + 4),9,100);
+    }
+  }
+  FUN_0045228a();
+  return;
+}
+

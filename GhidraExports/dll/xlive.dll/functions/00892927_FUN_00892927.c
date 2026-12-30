@@ -1,0 +1,11 @@
+// FUN_00892927 at 00892927
+
+void __fastcall FUN_00892927(undefined4 *param_1)
+
+{
+  param_1[1] = 0;
+  param_1[2] = 0;
+  *param_1 = &PTR_FUN_00449654;
+  return;
+}
+

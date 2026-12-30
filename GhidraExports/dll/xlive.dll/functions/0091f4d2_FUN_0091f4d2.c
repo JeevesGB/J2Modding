@@ -1,0 +1,8 @@
+// FUN_0091f4d2 at 0091f4d2
+
+undefined4 FUN_0091f4d2(uint param_1)
+
+{
+  return *(undefined4 *)(&DAT_00454170 + (param_1 & 3) * 4);
+}
+

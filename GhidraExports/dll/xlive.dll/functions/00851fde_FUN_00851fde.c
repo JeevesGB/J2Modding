@@ -1,0 +1,14 @@
+// FUN_00851fde at 00851fde
+
+void __fastcall FUN_00851fde(int *param_1)
+
+{
+  LONG LVar1;
+  
+  LVar1 = InterlockedDecrement(param_1 + 0x3a);
+  if ((LVar1 == 0) && (param_1 != (int *)0x0)) {
+    (**(code **)(*param_1 + 0x10))(1);
+  }
+  return;
+}
+

@@ -1,0 +1,16 @@
+// FUN_0090d96c at 0090d96c
+
+undefined4 FUN_0090d96c(int param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (*(int *)(param_1 + 4) == 0x27) {
+    uVar1 = FUN_0090fa66(*(undefined4 *)(param_1 + 0x10),param_1 + 8);
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+

@@ -1,0 +1,19 @@
+// FUN_008afc46 at 008afc46
+
+undefined4 __thiscall FUN_008afc46(int param_1,int *param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  *param_3 = 0;
+  iVar2 = *param_2;
+  iVar1 = FUN_009531bd(*(undefined4 *)(param_1 + 4));
+  if (*(int *)(param_1 + 0xc) <= iVar1 + iVar2) {
+    iVar2 = FUN_009531bd(*(undefined4 *)(param_1 + 4));
+    iVar2 = (*(int *)(param_1 + 0xc) - iVar2) + -1;
+  }
+  FUN_008af364(iVar2);
+  return 0;
+}
+

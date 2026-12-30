@@ -1,0 +1,16 @@
+// FUN_008ecfc2 at 008ecfc2
+
+undefined4 __thiscall FUN_008ecfc2(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 == 0) {
+    uVar1 = 0x276d;
+  }
+  else {
+    uVar1 = FUN_008f9cb5(param_2,param_2,param_3,0,0,1);
+  }
+  return uVar1;
+}
+

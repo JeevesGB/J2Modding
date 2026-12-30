@@ -1,0 +1,10 @@
+// FUN_00958a8e at 00958a8e
+
+wchar_t * FUN_00958a8e(void)
+
+{
+  return 
+  L"[frameset][instance][default]|1To2 > 1To2End;[frameset][instance][default]|1To3 > 1To3End;[frameset][instance]|1To4 > 1To4End;[frameset][instance]|1To5 > 1To5End;[frameset][instance]|1To6 > 1To6End;[frameset][instance]|1To7 > 1To7End;[frameset][instance]|1To8 > 1To8End;[frameset][instance][default]|2To1 > 2To1End;[frameset][instance][default]|2To3 > 2To3End;[frameset][instance]|2To4 > 2To4End;[frameset][instance]|2To5 > 2To5End;[frameset][instance]|2To6 > 2To6End;[frameset][instance]|2To7 > 2To7End;[frameset][instance]|2To8 > 2To8End;[frameset][instance][default]|3To1 > 3To1End;[frameset][instance][default]|3To2 > 3To2End;[frameset][instance]|3To4 > 3To4End;[frameset][instance]|3To5 > 3To5End;[frameset][instance]|3To6 > 3To6End;[frameset][instance]|3To7 > 3To7End;[frameset][instance]|3To8 > 3To8End;[frameset][instance]|4To1 > 4To1End;[frameset][instance]|4To2 > 4To2End;[frameset][instance]|4To3 > 4To3End;[frameset][instance]|4To5 > 4To5End;[frameset][instance]|4To6 > 4To6End;[frameset][instance]|4To7 > 4To7End;[frameset][instance]|4To8 > 4To8End;[frameset][instance]|5To1 > 5To1End;[frameset][instance]|5To2 > 5To2End;[frameset][instance]|5To3 > 5To3End;[frameset][instance]|5To4 > 5To4End;[frameset][instance]|5To6 > 5To6End;[frameset][instance]|5To7 > 5To7End;[frameset][instance]|5To8 > 5To8End;[frameset][instance]|6To1 > 6To1End;[frameset][instance]|6To2 > 6To2End;[frameset][instance]|6To3 > 6To3End;[frameset][instance]|6To4 > 6To4End;[frameset][instance]|6To5 > 6To5End;[frameset][instance]|6To7 > 6To7End;[frameset][instance]|6To8 > 6To8End;[frameset][instance]|7To1 > 7To1End;[frameset][instance]|7To2 > 7To2End;[frameset][instance]|7To3 > 7To3End;[frameset][instance]|7To4 > 7To4End;[frameset][instance]|7To5 > 7To5End;[frameset][instance]|7To6 > 7To6End;[frameset][instance]|7To8 > 7To8End;[frameset][instance]|8To1 > 8To1End;[frameset][instance]|8To2 > 8To2End;[frameset][instance]|8To3 > 8To3End;[frameset][instance]|8To4 > 8To4End;[frameset][instance]|8To5 > 8To5End;[frameset][instance]|8To6 > 8To6End;[frameset][ins..." /* TRUNCATED STRING LITERAL */
+  ;
+}
+

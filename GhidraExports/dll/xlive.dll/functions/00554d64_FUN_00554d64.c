@@ -1,0 +1,9 @@
+// FUN_00554d64 at 00554d64
+
+void FUN_00554d64(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  FUN_00554cb1(param_1,param_2,param_3,(param_4 != 0) - 1,0,0);
+  return;
+}
+
