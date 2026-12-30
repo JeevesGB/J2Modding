@@ -1,0 +1,10 @@
+# Build & packaging outputs
+build/
+dist/
+.buildenv/
+JFS\ Edit.spec
+build_log.txt
+Builds/
+
+# IDE / editor metadata
+.vs/

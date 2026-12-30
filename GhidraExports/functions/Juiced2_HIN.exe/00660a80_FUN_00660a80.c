@@ -1,0 +1,48 @@
+// FUN_00660a80 at 00660a80
+
+void FUN_00660a80(void)
+
+{
+  float fVar1;
+  undefined4 *in_EAX;
+  float10 fVar2;
+  
+  in_EAX[1] = 0x4001;
+  *in_EAX = jet::Physics::public_interface::IWheelProperties::vftable;
+  in_EAX[0x17] = 0x3f800000;
+  in_EAX[0x16] = 0x3f800000;
+  in_EAX[0x15] = 0x3f800000;
+  in_EAX[0x14] = 0x3f800000;
+  in_EAX[0x13] = 0x3f800000;
+  in_EAX[0x12] = 0x3f800000;
+  in_EAX[0x11] = 0x3f800000;
+  in_EAX[0x10] = 0x3f800000;
+  in_EAX[0xf] = 0x3f800000;
+  in_EAX[10] = 0x3f800000;
+  in_EAX[8] = 0x3f800000;
+  in_EAX[7] = 0x3f800000;
+  in_EAX[4] = 0x3f800000;
+  in_EAX[3] = 0x3f800000;
+  in_EAX[2] = 0x3f800000;
+  in_EAX[5] = 0;
+  in_EAX[6] = 0;
+  in_EAX[9] = 0x3f800000;
+  fVar2 = FUN_0040d196(0.0);
+  fVar1 = (float)in_EAX[9];
+  in_EAX[7] = 0;
+  in_EAX[9] = 0;
+  in_EAX[10] = (float)(fVar2 * (float10)fVar1 + fVar2 * (float10)fVar1);
+  in_EAX[0x13] = in_EAX[0x11];
+  fVar2 = FUN_0040d196((float)in_EAX[8] * (float)in_EAX[6]);
+  in_EAX[8] = 0;
+  in_EAX[10] = (float)(fVar2 * (float10)(float)in_EAX[9] + fVar2 * (float10)(float)in_EAX[9]);
+  fVar2 = FUN_0040d196((float)in_EAX[6] * 0.0);
+  in_EAX[10] = (float)(fVar2 * (float10)(float)in_EAX[9] + fVar2 * (float10)(float)in_EAX[9]);
+  FUN_00660d50();
+  in_EAX[0x14] = 0x3f800000;
+  in_EAX[0x15] = 0;
+  in_EAX[0x16] = 0;
+  in_EAX[0x17] = 0;
+  return;
+}
+

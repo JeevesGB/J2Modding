@@ -1,0 +1,39 @@
+// FUN_00594d80 at 00594d80
+
+void FUN_00594d80(char *param_1)
+
+{
+  char cVar1;
+  char *pcVar2;
+  undefined4 *puVar3;
+  undefined4 *unaff_EDI;
+  bool bVar4;
+  
+  unaff_EDI[2] = 0;
+  unaff_EDI[1] = 0;
+  unaff_EDI[3] = 0;
+  pcVar2 = param_1;
+  do {
+    cVar1 = *pcVar2;
+    pcVar2 = pcVar2 + 1;
+  } while (cVar1 != '\0');
+  bVar4 = DAT_007a0b9c != 0;
+  if (bVar4) {
+    EnterCriticalSection(DAT_007abfa0);
+  }
+  puVar3 = FUN_0057c460();
+  if (bVar4) {
+    LeaveCriticalSection(DAT_007abfa0);
+  }
+  pcVar2 = (char *)FUN_0056e300(pcVar2 + (1 - (int)(param_1 + 1)),0x10,0,0,puVar3);
+  *unaff_EDI = pcVar2;
+  do {
+    cVar1 = *param_1;
+    *pcVar2 = cVar1;
+    param_1 = param_1 + 1;
+    pcVar2 = pcVar2 + 1;
+  } while (cVar1 != '\0');
+  unaff_EDI[5] = 0;
+  return;
+}
+

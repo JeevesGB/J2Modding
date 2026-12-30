@@ -1,0 +1,14 @@
+// FUN_0040666b at 0040666b
+
+void FUN_0040666b(void)
+
+{
+  int unaff_ESI;
+  
+  FUN_00401333(0x18,600,FUN_00467cfd);
+  FUN_00401333(8,200,FUN_00467ce6);
+  FUN_00401333(0x18,0x13,&LAB_00468755);
+  FUN_0056e3b0(unaff_ESI);
+  return;
+}
+

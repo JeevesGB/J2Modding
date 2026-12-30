@@ -1,0 +1,34 @@
+// __recalloc_crt at 006c0675
+
+/* Library Function - Single Match
+    __recalloc_crt
+   
+   Library: Visual Studio 2005 Release */
+
+void * __cdecl __recalloc_crt(void *_Ptr,size_t _Count,size_t _Size)
+
+{
+  void *pvVar1;
+  uint dwMilliseconds;
+  
+  dwMilliseconds = 0;
+  do {
+    pvVar1 = FUN_006bdec5(_Ptr,_Count,_Size);
+    if (pvVar1 != (void *)0x0) {
+      return pvVar1;
+    }
+    if (_Size == 0) {
+      return (void *)0x0;
+    }
+    if (DAT_00797778 == 0) {
+      return (void *)0x0;
+    }
+    Sleep(dwMilliseconds);
+    dwMilliseconds = dwMilliseconds + 1000;
+    if (DAT_00797778 < dwMilliseconds) {
+      dwMilliseconds = 0xffffffff;
+    }
+  } while (dwMilliseconds != 0xffffffff);
+  return (void *)0x0;
+}
+
