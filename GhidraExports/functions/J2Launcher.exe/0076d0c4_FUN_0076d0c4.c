@@ -1,0 +1,19 @@
+// FUN_0076d0c4 at 0076d0c4
+
+undefined4 * FUN_0076d0c4(undefined4 param_1)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = (undefined4 *)FUN_007635ad(0x10,s___crypto_asn1_asn1_lib_c_00c848c8,0x196);
+  if (puVar1 == (undefined4 *)0x0) {
+    FUN_00762a94(0xd,0x82,0x41,s___crypto_asn1_asn1_lib_c_00c848c8,0x199);
+    return (undefined4 *)0x0;
+  }
+  *puVar1 = 0;
+  puVar1[1] = param_1;
+  puVar1[2] = 0;
+  puVar1[3] = 0;
+  return puVar1;
+}
+

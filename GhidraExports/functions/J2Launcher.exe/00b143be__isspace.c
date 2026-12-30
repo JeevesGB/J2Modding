@@ -1,0 +1,26 @@
+// _isspace at 00b143be
+
+/* Library Function - Single Match
+    _isspace
+   
+   Library: Visual Studio 2003 Release */
+
+int __cdecl _isspace(int _C)
+
+{
+  _ptiddata p_Var1;
+  pthreadlocinfo ptVar2;
+  int iVar3;
+  
+  p_Var1 = __getptd();
+  ptVar2 = (pthreadlocinfo)0x0;
+  if (p_Var1->_tfpecode != 0) {
+    ptVar2 = ___updatetlocinfo();
+  }
+  if (1 < (int)ptVar2->lc_category[1].refcount) {
+    iVar3 = ___isctype_mt(ptVar2,_C,8);
+    return iVar3;
+  }
+  return *(byte *)((int)ptVar2->lc_category[3].refcount + _C * 2) & 8;
+}
+

@@ -1,0 +1,59 @@
+// ___toupper_mt at 00af6b70
+
+/* Library Function - Single Match
+    ___toupper_mt
+   
+   Library: Visual Studio 2003 Release */
+
+uint ___toupper_mt(int param_1,uint param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  undefined4 uVar4;
+  int iVar5;
+  undefined4 local_8;
+  
+  uVar2 = param_2;
+  iVar5 = param_1;
+  if ((*(int *)(param_1 + 0x14) == 0) || ((*(int *)(param_1 + 0x24) != 0 && (param_2 < 0x80)))) {
+    if ((0x60 < (int)param_2) && ((int)param_2 < 0x7b)) {
+      return param_2 - 0x20;
+    }
+  }
+  else {
+    if (param_2 < 0x100) {
+      if (*(int *)(param_1 + 0x28) < 2) {
+        uVar3 = *(byte *)(*(int *)(param_1 + 0x48) + param_2 * 2) & 2;
+      }
+      else {
+        uVar3 = ___isctype_mt(param_1,param_2,2);
+      }
+      if (uVar3 == 0) {
+        return uVar2;
+      }
+    }
+    iVar1 = param_1;
+    if ((*(byte *)(*(int *)(iVar5 + 0x48) + 1 + ((int)uVar2 >> 8 & 0xffU) * 2) & 0x80) == 0) {
+      param_1._0_2_ = (ushort)(byte)uVar2;
+      uVar4 = 1;
+    }
+    else {
+      param_1._0_2_ = CONCAT11((byte)uVar2,(char)(uVar2 >> 8));
+      param_1._3_1_ = SUB41(iVar1,3);
+      param_1._0_3_ = (uint3)(ushort)param_1;
+      uVar4 = 2;
+    }
+    iVar5 = FUN_00afa59f(*(undefined4 *)(iVar5 + 0x14),0x200,&param_1,uVar4,&local_8,3,
+                         *(undefined4 *)(iVar5 + 4),1);
+    if (iVar5 != 0) {
+      if (iVar5 != 1) {
+        return (uint)CONCAT11((undefined1)local_8,local_8._1_1_);
+      }
+      return local_8 & 0xff;
+    }
+  }
+  return uVar2;
+}
+

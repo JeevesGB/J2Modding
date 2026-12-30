@@ -1,0 +1,35 @@
+// FUN_007c1376 at 007c1376
+
+undefined4 FUN_007c1376(undefined4 *param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  
+  iVar2 = FUN_007c3515(param_1,param_2,*(int *)(param_1[0xf] + 4) + param_1[0x12],param_1[0x11]);
+  if (iVar2 < 0) {
+    uVar3 = 0xffffffff;
+  }
+  else {
+    if (param_2 == 0x16) {
+      FUN_007c3d45(param_1,*(int *)(param_1[0xf] + 4) + param_1[0x12],iVar2);
+    }
+    iVar1 = param_1[0x11];
+    if (iVar2 == iVar1) {
+      if ((code *)param_1[0x19] != (code *)0x0) {
+        (*(code *)param_1[0x19])
+                  (1,*param_1,param_2,*(undefined4 *)(param_1[0xf] + 4),param_1[0x12] + iVar1,
+                   param_1,param_1[0x1a]);
+      }
+      uVar3 = 1;
+    }
+    else {
+      param_1[0x12] = param_1[0x12] + iVar2;
+      param_1[0x11] = iVar1 - iVar2;
+      uVar3 = 0;
+    }
+  }
+  return uVar3;
+}
+

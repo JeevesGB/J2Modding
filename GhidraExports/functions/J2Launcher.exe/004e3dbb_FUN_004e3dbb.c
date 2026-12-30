@@ -1,0 +1,24 @@
+// FUN_004e3dbb at 004e3dbb
+
+void FUN_004e3dbb(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if (DAT_00a0b92c == (code *)0x0) {
+    iVar1 = (*(code *)PTR_FUN_00cc754e)(s_KERNEL32_dll_00c63a88);
+    if (iVar1 != 0) {
+      uVar2 = (*DAT_00cc74e6)(s_KERNEL32_dll_00c63a88,s_GetDriveTypeA_00c63c88);
+      DAT_00a0b92c = (code *)(*(code *)PTR_FUN_00cc74e2)(uVar2);
+    }
+  }
+  if (DAT_00a0b92c != (code *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x004e3e58. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (*DAT_00a0b92c)();
+    return;
+  }
+  return;
+}
+
