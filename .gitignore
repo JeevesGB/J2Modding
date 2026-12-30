@@ -16,5 +16,9 @@
 #GhidraExports/edited/Juiced2_HIN.exe/
 #GhidraExports/edited/Juiced2Patcher.exe/
 
+# dll
+GhidraExports/dll/GDFB.dll/
+GhidraExports/dll/xlive.dll/
+
 # zips
 *.zip
