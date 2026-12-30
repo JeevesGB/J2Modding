@@ -1,0 +1,20 @@
+// __NLG_Notify1 at 0040ee2c
+
+/* Library Function - Single Match
+    __NLG_Notify1
+   
+   Libraries: Visual Studio 2017 Debug, Visual Studio 2017 Release, Visual Studio 2019 Debug, Visual
+   Studio 2019 Release */
+
+undefined4 __fastcall __NLG_Notify1(undefined4 param_1)
+
+{
+  undefined4 in_EAX;
+  undefined4 unaff_EBP;
+  
+  DAT_00415e7c = param_1;
+  DAT_00415e78 = in_EAX;
+  DAT_00415e80 = unaff_EBP;
+  return in_EAX;
+}
+
