@@ -4,6 +4,60 @@ Functions and Strings pulled from ghidra using these scripts.
 
 [Analysis](Docs/ANALYSIS.md)
 
+
+# Juiced 2 Modding
+
+Tools, Ghidra scripts, and analysis notes for reverse-engineering and modding **Juiced 2** (THQ / Juice Games).
+
+This repository collects:
+
+- Ghidra scripts used to extract strings and decompile functions from the game binaries
+- Exported function dumps and string tables (`GhidraExports/`)
+- Analysis notes (`Docs/ANALYSIS.md`)
+- Related tools (`Tools/`) such as JFSEdit and J2OBJ for working with the game’s archive format
+
+> **Note:** This is research / reverse-engineering material. Nothing here has been thoroughly tested in-game unless explicitly stated. Always back up your game files and saves before experimenting.
+
+## Repository Layout
+
+| Path | Description |
+|------|-------------|
+| `Docs/` | Analysis notes (start with [`ANALYSIS.md`](Docs/ANALYSIS.md)) |
+| `GhidraExports/` | Extracted strings and decompiled functions from the various executables |
+| `Tools/` | Supporting tools (JFSEdit, J2OBJ, etc.) for `.jfs` / `.jfshdr` archives |
+| `README.md` | This file |
+
+## The Binaries
+
+| Program | Approx. exported functions | Role |
+|---------|---------------------------:|------|
+| `Juiced2_HIN.exe` | ~12,520 | Main game |
+| `J2Launcher.exe` | ~6,613 | Launcher (heavily protected; limited analysis) |
+| `Juiced2Config.exe` | ~362 | Settings UI (writes to registry) |
+| `Juiced2Patcher.exe` | ~178 | Update / patch helper |
+
+See [`Docs/ANALYSIS.md`](Docs/ANALYSIS.md) for how these programs interact, known command-line options, save-game layout, archives, and suggested next steps.
+
+## Ghidra Scripts
+
+Two scripts were used to pull data out of the binaries. Copy them into your Ghidra scripts directory (or run them via the Script Manager / headless analyzer).
+
+### 1. `ExtractAllStrings.java`
+
+Extracts both defined and undefined strings from the current program and writes a sorted report.
+
+**Features**
+- Configurable minimum string length (`MIN_LENGTH`, default 4)
+- Optionally includes undefined (raw memory) strings (`INCLUDE_UNDEFINED`)
+- Filters to printable ASCII / Unicode
+- Outputs a tabular text file: `Address | Length | Type | String`
+- Asks for an output folder interactively (or can be adapted for headless use)
+
+**Typical usage**
+1. Open the target executable in Ghidra and let analysis finish.
+2. Run the script from the Script Manager (`Tools → Extract All Strings` if the menu path is registered).
+3. Choose an output directory. The script writes `<programname>.strings.txt`.
+
 ###### ExtractAllStrings.java
 ```
 // ExtractAllStrings.java
@@ -205,6 +259,32 @@ public class ExtractAllStrings extends GhidraScript {
 
 ```
 
+
+
+### 2. `ExportFunctionsToC.java`
+
+Decompiles every function in the program and writes each one to its own `.c` file. Also produces an `index.csv` for easy lookup.
+
+**Features**
+- One `.c` file per function (named `<address>_<sanitized_name>.c`)
+- 60-second decompile timeout per function (configurable)
+- Progress monitor + cancellation support
+- `index.csv` columns: `address, name, bytes, file, status`
+- Works interactively or headlessly (pass the output folder as a script argument)
+
+**Typical usage (GUI)**
+1. Open the program in Ghidra.
+2. Run the script and choose an output folder.
+3. Wait for decompilation to finish (large binaries take a long time).
+
+**Headless example**
+```bash
+analyzeHeadless /path/to/project ProjectName \
+  -process Juiced2_HIN.exe \
+  -scriptPath /path/to/scripts \
+  -postScript ExportFunctionsToC.java /path/to/output/folder
+```
+
 ###### ExportFunctionsToC.java
 ```
 // Decompiles every function and writes each one to its own .c file.
@@ -293,3 +373,40 @@ public class ExportFunctionsToC extends GhidraScript {
 }
 
 ```
+
+## Quick Start for New Contributors
+
+1. Clone the repo.
+2. Read [`Docs/ANALYSIS.md`](Docs/ANALYSIS.md) for the current state of knowledge (command-line flags, save format, archives, registry keys, etc.).
+3. If you want to re-run the extraction yourself:
+   - Import the relevant `.exe` into a fresh Ghidra project.
+   - Run auto-analysis.
+   - Execute the two scripts above.
+4. Explore `Tools/` for utilities that already understand the game’s `.jfs` / `.jfshdr` archive format.
+
+## Known Interesting Areas (from analysis)
+
+- **Command-line options** parsed in `FUN_0040a63d` (`-noursula`, `-cardebug`, `-name`, `-team`, multiplayer test flags, etc.).
+- **Save games**: `RGMH` header + thumbnail + version + data + checksum. Cash location and some flag blocks identified; owned cars / parts still unknown.
+- **Config**: Registry key `HKEY_CURRENT_USER\Software\THQ\Juiced2_HIN`.
+- **Archives**: `name.jfshdr` (index) + `name.jfs` (data). Tools already exist in this repo.
+- **Menus / cheats**: Front-end registration and navigation located; the actual cheat-string checker has not yet been found.
+
+See the full analysis document for details and suggested next research steps.
+
+## Contributing / Next Steps
+
+Useful directions (in roughly increasing difficulty):
+
+1. Test the known command-line options on a backed-up install.
+2. Map more of the save-game structure (especially cars, parts, and the 85 flags).
+3. Improve or extend the Ghidra scripts (e.g. better Unicode handling, parallel decompilation, filtering by name/address ranges).
+4. Document the archive format more thoroughly and improve the tools in `Tools/`.
+5. Locate the cheat entry / validation logic.
+
+Pull requests that add analysis notes, cleaner exports, or working tools are welcome.
+
+## Disclaimer
+
+This project is for educational and research purposes. The original game is commercial software. Do not redistribute copyrighted game binaries or assets.
+
