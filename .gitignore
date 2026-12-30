@@ -14,7 +14,7 @@ GhidraExports/strings/Juiced2Patcher.exe/
 GhidraExports/edited/J2Launcher.exe/
 GhidraExports/edited/Juiced2Config.exe/
 GhidraExports/edited/Juiced2_HIN.exe/
-GhidraExports/edited/Juiced2Patcher.exe/
+#GhidraExports/edited/Juiced2Patcher.exe/
 
 # zips
 *.zip
